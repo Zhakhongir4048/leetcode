@@ -108,31 +108,6 @@ class Solution {
 }
 ```
 
-## Kotlin
-
-```
-class Solution {
-    fun isPalindrome(s: String): Boolean {
-        var left = 0
-        var right = s.length - 1
-        val array = s.toCharArray();
-        while (left <= right) {
-            if (!array[left].isLetterOrDigit()) {
-                left++
-            } else if (!array[right].isLetterOrDigit()) {
-                right--
-            } else if (array[left].lowercaseChar() != array[right].lowercaseChar()) {
-                return false
-            } else {
-                left++
-                right--
-            }
-        }
-        return true
-    }
-}
-```
-
 ### Решение. 2 подход
 
 Аналогичен 1 подходу, Только уходим от Character класса.
@@ -193,41 +168,6 @@ class Solution {
             return (char) ('a' + (source - 'A')) ;
         }
         return source;
-    }
-}
-```
-
-## Kotlin
-
-```
-class Solution {
-    fun isPalindrome(s: String): Boolean {
-        var left = 0
-        var right = s.length - 1
-        val array = s.toCharArray();
-        while (left <= right) {
-            if (!isLetterOrDigit(array[left])) {
-                left++
-            } else if (!isLetterOrDigit(array[right])) {
-                right--
-            } else if (toLowerCase(array[left]) != toLowerCase(array[right])) {
-                return false
-            } else {
-                left++
-                right--
-            }
-        }
-        return true
-    }
-
-    private fun isLetterOrDigit(source: Char): Boolean =
-        (source in 'A'..'Z') || (source in 'a'..'z') || (source in '0'..'9');
-
-    private fun toLowerCase(c: Char): Char {
-        if (c in 'A'..'Z') {
-            return 'a' + (c - 'A')
-        }
-        return c
     }
 }
 ```

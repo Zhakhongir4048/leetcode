@@ -4,25 +4,28 @@ package com.lessons.leetcode.two_pointers;
  * Ready
  * <a href="https://leetcode.com/problems/valid-palindrome/description/">...</a>
  */
-public class ValidPalindrome125Java {
+public class ValidPalindrome125 {
 
     public boolean isPalindrome(String s) {
+        char[] ar = s.toCharArray();
+
         int left = 0;
-        int right = s.length() - 1;
-        char[] array = s.toCharArray();
+        int right = ar.length - 1;
 
         while (left <= right) {
-            if (isLetterOrDigit(array[left])) {
+            if (!isLetterOrDigit(ar[left])) {
                 left++;
-            } else if (isLetterOrDigit(array[right])) {
-                right--;
-            } else if (toLowerCase(array[left]) != toLowerCase(array[right])) {
-                return false;
-            } else {
-                left++;
-                right--;
+                continue;
             }
+            if (!isLetterOrDigit(ar[right])) {
+                right--;
+                continue;
+            }
+            if (toLowerCase(ar[left]) != toLowerCase(ar[right])) return false;
+            left++;
+            right--;
         }
+
         return true;
     }
 

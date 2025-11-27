@@ -16,8 +16,8 @@
 2. **Цикл по первому числу**
 ```
 for (int i = 0; i < nums.length; i++) {
-		if (i > 0 && nums[i] == nums[i - 1]) continue;
-}	
+    if (i > 0 && nums[i] == nums[i - 1]) continue;
+}
 ```
 
 - Фиксируем первый элемент тройки nums[i].
@@ -197,64 +197,6 @@ class Solution {
 
         for (int t = 0; t < tmp.length; t++) {
             arr[left + t] = tmp[t];
-        }
-    }
-}
-```
-
-## Kotlin
-```
-class Solution {
-    fun threeSum(nums: IntArray): List<List<Int>> {
-        val res = mutableListOf<List<Int>>()
-        mergeSort(nums, 0, nums.lastIndex)
-
-        for (i in nums.indices) {
-            if (i > 0 && nums[i] == nums[i - 1]) continue
-
-            var j = i + 1
-            var k = nums.lastIndex
-
-            while (j < k) {
-                val total = nums[i] + nums[j] + nums[k]
-                when {
-                    total > 0 -> k--
-                    total < 0 -> j++
-                    else -> {
-                        res.add(listOf(nums[i], nums[j], nums[k]))
-                        j++
-                        k--
-                        while (j < k && nums[j] == nums[j - 1]) j++
-                        while (j < k && nums[k] == nums[k + 1]) k--
-                    }
-                }
-            }
-        }
-        return res
-    }
-
-    private fun mergeSort(arr: IntArray, left: Int, right: Int) {
-        if (left >= right) return
-        val mid = (left + right) / 2
-        mergeSort(arr, left, mid)
-        mergeSort(arr, mid + 1, right)
-        merge(arr, left, mid, right)
-    }
-
-    private fun merge(arr: IntArray, left: Int, mid: Int, right: Int) {
-        val tmp = IntArray(right - left + 1)
-        var i = left
-        var j = mid + 1
-        var k = 0
-
-        while (i <= mid && j <= right) {
-            tmp[k++] = if (arr[i] < arr[j]) arr[i++] else arr[j++]
-        }
-        while (i <= mid) tmp[k++] = arr[i++]
-        while (j <= right) tmp[k++] = arr[j++]
-
-        for (t in tmp.indices) {
-            arr[left + t] = tmp[t]
         }
     }
 }
