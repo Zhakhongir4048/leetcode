@@ -13,7 +13,7 @@ nums = [2, 7, 11, 15], target = 9  →  [0, 1]   (2 + 7 = 9)
 
 ## Анимация
 
-![Как работает алгоритм Two Sum](TwoSum1.svg)
+![Как работает алгоритм Two Sum](TwoSum.svg)
 
 > Жёлтая клетка — текущий элемент `nums[i]`. Синие плашки внизу — что уже лежит в `numToIndex`.
 > Зелёным подсвечивается найденная пара.
@@ -21,7 +21,7 @@ nums = [2, 7, 11, 15], target = 9  →  [0, 1]   (2 + 7 = 9)
 ## Мой код
 
 ```java
-public class TwoSum1Java {
+public class TwoSum {
 
     public int[] twoSum(int[] nums, int target) {
         Map<Integer, Integer> numToIndex = new HashMap<>();
