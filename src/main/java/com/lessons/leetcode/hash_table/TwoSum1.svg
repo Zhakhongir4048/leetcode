@@ -1,0 +1,134 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="470" viewBox="0 0 800 470" font-family="Arial, sans-serif">
+<rect width="800" height="470" rx="16" fill="#ffffff" stroke="#d1d5db"/>
+<text x="400" y="40" text-anchor="middle" font-size="22" font-weight="bold" fill="#1f2937">Two Sum: nums = [3, 8, 4, 11, 5], target = 9</text>
+<text x="40" y="168" font-size="16" fill="#6b7280">nums</text>
+<text x="40" y="228" font-size="14" fill="#6b7280">индекс</text>
+<rect x="150" y="120" width="80" height="70" rx="10" fill="#f9fafb" stroke="#d1d5db" stroke-width="2"/>
+<text x="190" y="164" text-anchor="middle" font-size="26" font-weight="bold" fill="#1f2937">3</text>
+<text x="190" y="228" text-anchor="middle" font-size="16" fill="#6b7280">0</text>
+<rect x="250" y="120" width="80" height="70" rx="10" fill="#f9fafb" stroke="#d1d5db" stroke-width="2"/>
+<text x="290" y="164" text-anchor="middle" font-size="26" font-weight="bold" fill="#1f2937">8</text>
+<text x="290" y="228" text-anchor="middle" font-size="16" fill="#6b7280">1</text>
+<rect x="350" y="120" width="80" height="70" rx="10" fill="#f9fafb" stroke="#d1d5db" stroke-width="2"/>
+<text x="390" y="164" text-anchor="middle" font-size="26" font-weight="bold" fill="#1f2937">4</text>
+<text x="390" y="228" text-anchor="middle" font-size="16" fill="#6b7280">2</text>
+<rect x="450" y="120" width="80" height="70" rx="10" fill="#f9fafb" stroke="#d1d5db" stroke-width="2"/>
+<text x="490" y="164" text-anchor="middle" font-size="26" font-weight="bold" fill="#1f2937">11</text>
+<text x="490" y="228" text-anchor="middle" font-size="16" fill="#6b7280">3</text>
+<rect x="550" y="120" width="80" height="70" rx="10" fill="#f9fafb" stroke="#d1d5db" stroke-width="2"/>
+<text x="590" y="164" text-anchor="middle" font-size="26" font-weight="bold" fill="#1f2937">5</text>
+<text x="590" y="228" text-anchor="middle" font-size="16" fill="#6b7280">4</text>
+<text x="40" y="330" font-size="16" fill="#6b7280">numToIndex</text>
+<text x="40" y="350" font-size="13" fill="#6b7280">(число → индекс)</text>
+<g opacity="1"><animate attributeName="opacity" values="1;0" keyTimes="0;0.1429" calcMode="discrete" dur="21s" repeatCount="indefinite"/>
+<text x="400" y="270" text-anchor="middle" font-size="18" fill="#1f2937">Старт: numToIndex пустой, идём по массиву слева направо</text>
+<text x="150" y="345" font-size="16" fill="#6b7280">{ } пусто</text>
+<rect x="40" y="398" width="720" height="44" rx="10" fill="#2563eb" opacity="0.1"/>
+<text x="400" y="427" text-anchor="middle" font-size="19" font-weight="bold" fill="#2563eb">target = 9</text>
+<text x="770" y="462" text-anchor="end" font-size="11" fill="#6b7280">шаг 0 / 6</text>
+</g>
+<g opacity="0"><animate attributeName="opacity" values="0;1;0" keyTimes="0;0.1429;0.2857" calcMode="discrete" dur="21s" repeatCount="indefinite"/>
+<rect x="150" y="120" width="80" height="70" rx="10" fill="#fde68a" stroke="#d97706" stroke-width="3"/>
+<text x="190" y="164" text-anchor="middle" font-size="26" font-weight="bold" fill="#1f2937">3</text>
+<text x="190" y="92" text-anchor="middle" font-size="18" font-weight="bold" fill="#d97706">i</text>
+<path d="M190 98 L190 114 M184 108 L190 116 L196 108" stroke="#d97706" stroke-width="3" fill="none"/>
+<text x="400" y="270" text-anchor="middle" font-size="18" fill="#1f2937">i = 0: nums[i] = 3, ищем пару: 9 − 3 = 6</text>
+<rect x="150" y="320" width="105" height="40" rx="8" fill="#e0e7ff" stroke="#d97706" stroke-width="3"/>
+<text x="202" y="346" text-anchor="middle" font-size="18" font-weight="bold" fill="#1f2937">3 → 0</text>
+<text x="202" y="378" text-anchor="middle" font-size="12" fill="#d97706">новое</text>
+<rect x="40" y="398" width="720" height="44" rx="10" fill="#c2410c" opacity="0.1"/>
+<text x="400" y="427" text-anchor="middle" font-size="19" font-weight="bold" fill="#c2410c">6 нет в map → кладём 3 → 0</text>
+<text x="770" y="462" text-anchor="end" font-size="11" fill="#6b7280">шаг 1 / 6</text>
+</g>
+<g opacity="0"><animate attributeName="opacity" values="0;1;0" keyTimes="0;0.2857;0.4286" calcMode="discrete" dur="21s" repeatCount="indefinite"/>
+<rect x="250" y="120" width="80" height="70" rx="10" fill="#fde68a" stroke="#d97706" stroke-width="3"/>
+<text x="290" y="164" text-anchor="middle" font-size="26" font-weight="bold" fill="#1f2937">8</text>
+<text x="290" y="92" text-anchor="middle" font-size="18" font-weight="bold" fill="#d97706">i</text>
+<path d="M290 98 L290 114 M284 108 L290 116 L296 108" stroke="#d97706" stroke-width="3" fill="none"/>
+<text x="400" y="270" text-anchor="middle" font-size="18" fill="#1f2937">i = 1: nums[i] = 8, ищем пару: 9 − 8 = 1</text>
+<rect x="150" y="320" width="105" height="40" rx="8" fill="#e0e7ff" stroke="#6366f1" stroke-width="1.5"/>
+<text x="202" y="346" text-anchor="middle" font-size="18" font-weight="bold" fill="#1f2937">3 → 0</text>
+<rect x="270" y="320" width="105" height="40" rx="8" fill="#e0e7ff" stroke="#d97706" stroke-width="3"/>
+<text x="322" y="346" text-anchor="middle" font-size="18" font-weight="bold" fill="#1f2937">8 → 1</text>
+<text x="322" y="378" text-anchor="middle" font-size="12" fill="#d97706">новое</text>
+<rect x="40" y="398" width="720" height="44" rx="10" fill="#c2410c" opacity="0.1"/>
+<text x="400" y="427" text-anchor="middle" font-size="19" font-weight="bold" fill="#c2410c">1 нет в map → кладём 8 → 1</text>
+<text x="770" y="462" text-anchor="end" font-size="11" fill="#6b7280">шаг 2 / 6</text>
+</g>
+<g opacity="0"><animate attributeName="opacity" values="0;1;0" keyTimes="0;0.4286;0.5714" calcMode="discrete" dur="21s" repeatCount="indefinite"/>
+<rect x="350" y="120" width="80" height="70" rx="10" fill="#fde68a" stroke="#d97706" stroke-width="3"/>
+<text x="390" y="164" text-anchor="middle" font-size="26" font-weight="bold" fill="#1f2937">4</text>
+<text x="390" y="92" text-anchor="middle" font-size="18" font-weight="bold" fill="#d97706">i</text>
+<path d="M390 98 L390 114 M384 108 L390 116 L396 108" stroke="#d97706" stroke-width="3" fill="none"/>
+<text x="400" y="270" text-anchor="middle" font-size="18" fill="#1f2937">i = 2: nums[i] = 4, ищем пару: 9 − 4 = 5</text>
+<rect x="150" y="320" width="105" height="40" rx="8" fill="#e0e7ff" stroke="#6366f1" stroke-width="1.5"/>
+<text x="202" y="346" text-anchor="middle" font-size="18" font-weight="bold" fill="#1f2937">3 → 0</text>
+<rect x="270" y="320" width="105" height="40" rx="8" fill="#e0e7ff" stroke="#6366f1" stroke-width="1.5"/>
+<text x="322" y="346" text-anchor="middle" font-size="18" font-weight="bold" fill="#1f2937">8 → 1</text>
+<rect x="390" y="320" width="105" height="40" rx="8" fill="#e0e7ff" stroke="#d97706" stroke-width="3"/>
+<text x="442" y="346" text-anchor="middle" font-size="18" font-weight="bold" fill="#1f2937">4 → 2</text>
+<text x="442" y="378" text-anchor="middle" font-size="12" fill="#d97706">новое</text>
+<rect x="40" y="398" width="720" height="44" rx="10" fill="#c2410c" opacity="0.1"/>
+<text x="400" y="427" text-anchor="middle" font-size="19" font-weight="bold" fill="#c2410c">5 нет в map → кладём 4 → 2</text>
+<text x="770" y="462" text-anchor="end" font-size="11" fill="#6b7280">шаг 3 / 6</text>
+</g>
+<g opacity="0"><animate attributeName="opacity" values="0;1;0" keyTimes="0;0.5714;0.7143" calcMode="discrete" dur="21s" repeatCount="indefinite"/>
+<rect x="450" y="120" width="80" height="70" rx="10" fill="#fde68a" stroke="#d97706" stroke-width="3"/>
+<text x="490" y="164" text-anchor="middle" font-size="26" font-weight="bold" fill="#1f2937">11</text>
+<text x="490" y="92" text-anchor="middle" font-size="18" font-weight="bold" fill="#d97706">i</text>
+<path d="M490 98 L490 114 M484 108 L490 116 L496 108" stroke="#d97706" stroke-width="3" fill="none"/>
+<text x="400" y="270" text-anchor="middle" font-size="18" fill="#1f2937">i = 3: nums[i] = 11, ищем пару: 9 − 11 = -2</text>
+<rect x="150" y="320" width="105" height="40" rx="8" fill="#e0e7ff" stroke="#6366f1" stroke-width="1.5"/>
+<text x="202" y="346" text-anchor="middle" font-size="18" font-weight="bold" fill="#1f2937">3 → 0</text>
+<rect x="270" y="320" width="105" height="40" rx="8" fill="#e0e7ff" stroke="#6366f1" stroke-width="1.5"/>
+<text x="322" y="346" text-anchor="middle" font-size="18" font-weight="bold" fill="#1f2937">8 → 1</text>
+<rect x="390" y="320" width="105" height="40" rx="8" fill="#e0e7ff" stroke="#6366f1" stroke-width="1.5"/>
+<text x="442" y="346" text-anchor="middle" font-size="18" font-weight="bold" fill="#1f2937">4 → 2</text>
+<rect x="510" y="320" width="105" height="40" rx="8" fill="#e0e7ff" stroke="#d97706" stroke-width="3"/>
+<text x="562" y="346" text-anchor="middle" font-size="18" font-weight="bold" fill="#1f2937">11 → 3</text>
+<text x="562" y="378" text-anchor="middle" font-size="12" fill="#d97706">новое</text>
+<rect x="40" y="398" width="720" height="44" rx="10" fill="#c2410c" opacity="0.1"/>
+<text x="400" y="427" text-anchor="middle" font-size="19" font-weight="bold" fill="#c2410c">-2 нет в map → кладём 11 → 3</text>
+<text x="770" y="462" text-anchor="end" font-size="11" fill="#6b7280">шаг 4 / 6</text>
+</g>
+<g opacity="0"><animate attributeName="opacity" values="0;1;0" keyTimes="0;0.7143;0.8571" calcMode="discrete" dur="21s" repeatCount="indefinite"/>
+<rect x="550" y="120" width="80" height="70" rx="10" fill="#fde68a" stroke="#d97706" stroke-width="3"/>
+<text x="590" y="164" text-anchor="middle" font-size="26" font-weight="bold" fill="#1f2937">5</text>
+<text x="590" y="92" text-anchor="middle" font-size="18" font-weight="bold" fill="#d97706">i</text>
+<path d="M590 98 L590 114 M584 108 L590 116 L596 108" stroke="#d97706" stroke-width="3" fill="none"/>
+<rect x="350" y="120" width="80" height="70" rx="10" fill="#bbf7d0" stroke="#16a34a" stroke-width="3"/>
+<text x="390" y="164" text-anchor="middle" font-size="26" font-weight="bold" fill="#1f2937">4</text>
+<text x="400" y="270" text-anchor="middle" font-size="18" fill="#1f2937">i = 4: nums[i] = 5, ищем пару: 9 − 5 = 4</text>
+<rect x="150" y="320" width="105" height="40" rx="8" fill="#e0e7ff" stroke="#6366f1" stroke-width="1.5"/>
+<text x="202" y="346" text-anchor="middle" font-size="18" font-weight="bold" fill="#1f2937">3 → 0</text>
+<rect x="270" y="320" width="105" height="40" rx="8" fill="#e0e7ff" stroke="#6366f1" stroke-width="1.5"/>
+<text x="322" y="346" text-anchor="middle" font-size="18" font-weight="bold" fill="#1f2937">8 → 1</text>
+<rect x="390" y="320" width="105" height="40" rx="8" fill="#bbf7d0" stroke="#16a34a" stroke-width="3"/>
+<text x="442" y="346" text-anchor="middle" font-size="18" font-weight="bold" fill="#1f2937">4 → 2</text>
+<rect x="510" y="320" width="105" height="40" rx="8" fill="#e0e7ff" stroke="#6366f1" stroke-width="1.5"/>
+<text x="562" y="346" text-anchor="middle" font-size="18" font-weight="bold" fill="#1f2937">11 → 3</text>
+<rect x="40" y="398" width="720" height="44" rx="10" fill="#16a34a" opacity="0.1"/>
+<text x="400" y="427" text-anchor="middle" font-size="19" font-weight="bold" fill="#16a34a">4 есть в map (индекс 2)! → return [2, 4]</text>
+<text x="770" y="462" text-anchor="end" font-size="11" fill="#6b7280">шаг 5 / 6</text>
+</g>
+<g opacity="0"><animate attributeName="opacity" values="0;1" keyTimes="0;0.8571" calcMode="discrete" dur="21s" repeatCount="indefinite"/>
+<rect x="550" y="120" width="80" height="70" rx="10" fill="#fde68a" stroke="#d97706" stroke-width="3"/>
+<text x="590" y="164" text-anchor="middle" font-size="26" font-weight="bold" fill="#1f2937">5</text>
+<text x="590" y="92" text-anchor="middle" font-size="18" font-weight="bold" fill="#d97706">i</text>
+<path d="M590 98 L590 114 M584 108 L590 116 L596 108" stroke="#d97706" stroke-width="3" fill="none"/>
+<rect x="350" y="120" width="80" height="70" rx="10" fill="#bbf7d0" stroke="#16a34a" stroke-width="3"/>
+<text x="390" y="164" text-anchor="middle" font-size="26" font-weight="bold" fill="#1f2937">4</text>
+<text x="400" y="270" text-anchor="middle" font-size="18" fill="#1f2937">Ответ: nums[2] + nums[4] = 4 + 5 = 9</text>
+<rect x="150" y="320" width="105" height="40" rx="8" fill="#e0e7ff" stroke="#6366f1" stroke-width="1.5"/>
+<text x="202" y="346" text-anchor="middle" font-size="18" font-weight="bold" fill="#1f2937">3 → 0</text>
+<rect x="270" y="320" width="105" height="40" rx="8" fill="#e0e7ff" stroke="#6366f1" stroke-width="1.5"/>
+<text x="322" y="346" text-anchor="middle" font-size="18" font-weight="bold" fill="#1f2937">8 → 1</text>
+<rect x="390" y="320" width="105" height="40" rx="8" fill="#bbf7d0" stroke="#16a34a" stroke-width="3"/>
+<text x="442" y="346" text-anchor="middle" font-size="18" font-weight="bold" fill="#1f2937">4 → 2</text>
+<rect x="510" y="320" width="105" height="40" rx="8" fill="#e0e7ff" stroke="#6366f1" stroke-width="1.5"/>
+<text x="562" y="346" text-anchor="middle" font-size="18" font-weight="bold" fill="#1f2937">11 → 3</text>
+<rect x="40" y="398" width="720" height="44" rx="10" fill="#16a34a" opacity="0.1"/>
+<text x="400" y="427" text-anchor="middle" font-size="19" font-weight="bold" fill="#16a34a">return new int[]{2, 4}</text>
+<text x="770" y="462" text-anchor="end" font-size="11" fill="#6b7280">шаг 6 / 6</text>
+</g>
+</svg>
