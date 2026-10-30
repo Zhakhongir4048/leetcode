@@ -118,35 +118,3 @@ class BSTIterator {
     }
 }
 ```
-
-## Kotlin
-```
-import java.util.ArrayDeque
-
-class BSTIterator(root: TreeNode?) {
-
-    private val stack = ArrayDeque<TreeNode>()
-
-    init {
-        addLeftChildren(root)
-    }
-
-    fun next(): Int {
-        val current = stack.pop()
-        addLeftChildren(current.right)
-        return current.`val`
-    }
-
-    fun hasNext(): Boolean {
-        return stack.isNotEmpty()
-    }
-
-    private fun addLeftChildren(node: TreeNode?) {
-        var curr = node
-        while (curr != null) {
-            stack.push(curr)
-            curr = curr.left
-        }
-    }
-}
-```

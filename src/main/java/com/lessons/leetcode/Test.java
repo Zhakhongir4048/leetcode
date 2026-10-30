@@ -14,60 +14,75 @@ import java.util.TreeSet;
 public class Test {
 
     public static void main(String[] args) {
-        // ~
-        int var = 121; // двоичный вид: 00000000 00000000 00000000 01111001
-        int not_v = ~var; // двоичный вид: 11111111 11111111 11111111 10000110 (число -122) 7 младших бит 0000110 -> 121 + 1
-        System.out.println(not_v); // - 121
 
-        // &
-        byte flags = 5; // 00000101
-        byte mask = 4; // 00000100
+        int[] ints = sortJumbled(new int[]{8, 9, 4, 0, 2, 1, 3, 5, 7, 6}, new int[]{991, 338, 38});
+        System.out.println(Arrays.toString(ints));
+    }
 
-        System.out.println(flags & mask); // 00000100 число 4
+    public static int[] sortJumbled(int[] mapping, int[] nums) {
+        // Кэш для преобразованных чисел
+        Map<Integer, Integer> cache = new HashMap<>();
 
-        byte f = 13; // 00001101
-        byte m = 5; // 00000101
+        // Заполним кэш один раз
+        for (int num : nums) {
+            cache.put(num, modify(num, mapping));
+        }
+        mergeSort(0, nums.length - 1, nums, cache);
+        return nums;
+    }
 
-        System.out.println((byte) (f & ~m)); // двоичная запись результат = 00001000, число 8
+    public static void mergeSort(int left, int right, int[] nums, Map<Integer, Integer> cache) {
+        if (left < right) {
+            int mid = (left + right) / 2;
+            mergeSort(left, mid, nums, cache);
+            mergeSort(mid + 1, right, nums, cache);
+            merge(left, mid, right, nums, cache);
+        }
+    }
 
-        // |
-        byte j = 8; // 00001000
-        byte i = 5; // 00000101
+    private static void merge(int left, int mid, int right, int[] nums, Map<Integer, Integer> cache) {
+        int[] temp = new int[right - left + 1];
+        int l = left, r = mid + 1, idx = 0;
 
-        System.out.println((byte) (j | i)); // 00001101 число 13
+        while (l <= mid && r <= right) {
+            int leftNum = cache.get(nums[l]);
+            int rightNum = cache.get(nums[r]);
 
-        // ^ XOR, переключение бита, при XOR не происходит потери данных
-        byte k = 9; // 00001001
-        byte d = 1; // 00000001
-
-        byte x = (byte) (k ^ d);
-        System.out.println(x); // 00001000 (число 8)
-        System.out.println(x ^ d); // 00001001 (число 9)
-
-
-        String[] messages =
-                {"Сегодня в #ПИТЕР идет #ДОЖДЬ",
-                        "Вчера в #москва был #дождь",
-                        "Сегодня в #МОСКВА хорошая погода",
-                        "Завтра приеду в #Москва"
-                };
-
-        List<String> result = new ArrayList<>();
-        StringBuilder builder = new StringBuilder();
-
-        for (String message : messages) {
-            String[] split = message.split(" ");
-            for (String str : split) {
-                if (str.startsWith("#")) {
-                    result.add(builder.append(str).reverse().toString());
-                    builder.delete(0, builder.length());
-                }
+            if (leftNum <= rightNum) {
+                temp[idx++] = nums[l++];
+            } else {
+                temp[idx++] = nums[r++];
             }
         }
-        System.out.println(result);
 
-        merge(new int[]{1, 2, 3, 0, 0, 0}, 3, new int[]{2, 5, 6}, 3);
-        reverseWords("Let's take LeetCode contest");
+        while (l <= mid) temp[idx++] = nums[l++];
+        while (r <= right) temp[idx++] = nums[r++];
+
+        for (int i = 0; i < temp.length; i++) {
+            nums[left + i] = temp[i];
+        }
+    }
+
+    private static int modify(int num, int[] mapping) {
+        int temp = num;
+        int count = 1;
+
+        // считаем количество цифр
+        while (temp >= 10) {
+            temp /= 10; // Берем первое число
+            count *= 10; // Переход к следующему разряду
+        }
+
+        int restores = 0;
+
+        // выводим цифры слева направо
+        while (count > 0) {
+            int digitM = mapping[(num / count)]; // берём левую цифру
+            restores = restores * 10 + digitM; // собираем целое число слева направо
+            num %= count; // убираем левую цифру
+            count /= 10; // переходим к следующему разряду
+        }
+        return restores;
     }
 
     public boolean isPowerOfTwo(int n) {

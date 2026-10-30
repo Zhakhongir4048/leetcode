@@ -18,9 +18,31 @@ public class Test2 {
 //
 //        System.out.println(sum);
 
-        long s = 1000000000L + 1000000000L + 1000000000L + 1000000000L;
+//        long s = 1000000000L + 1000000000L + 1000000000L + 1000000000L;
+//
+//        System.out.println(s);
 
-        System.out.println(s);
+        int num = 978;
+        int temp = num;
+        int count = 1;
+
+        // считаем количество цифр
+        while (temp >= 10) {
+            temp /= 10;
+            count *= 10;
+        }
+
+        int restores = 0;
+
+        // выводим цифры слева направо
+        while (count > 0) {
+            restores = restores * 10 + (num / count);
+            num %= count;
+            count /= 10;
+        }
+
+        System.out.println(restores);
+
     }
 
 
