@@ -1,0 +1,141 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="470" viewBox="0 0 800 470" font-family="Arial, sans-serif">
+<rect width="800" height="470" rx="16" fill="#ffffff" stroke="#d1d5db"/>
+<text x="400" y="40" text-anchor="middle" font-size="22" font-weight="bold" fill="#1f2937">First Letter to Appear Twice: s = "abccbaacz"</text>
+<text x="40" y="156" font-size="16" fill="#6b7280">array</text>
+<text x="40" y="210" font-size="14" fill="#6b7280">индекс</text>
+<rect x="130" y="120" width="58" height="58" rx="10" fill="#f9fafb" stroke="#d1d5db" stroke-width="2"/>
+<text x="159" y="158" text-anchor="middle" font-size="26" font-weight="bold" fill="#1f2937">a</text>
+<text x="159" y="210" text-anchor="middle" font-size="16" fill="#6b7280">0</text>
+<rect x="200" y="120" width="58" height="58" rx="10" fill="#f9fafb" stroke="#d1d5db" stroke-width="2"/>
+<text x="229" y="158" text-anchor="middle" font-size="26" font-weight="bold" fill="#1f2937">b</text>
+<text x="229" y="210" text-anchor="middle" font-size="16" fill="#6b7280">1</text>
+<rect x="270" y="120" width="58" height="58" rx="10" fill="#f9fafb" stroke="#d1d5db" stroke-width="2"/>
+<text x="299" y="158" text-anchor="middle" font-size="26" font-weight="bold" fill="#1f2937">c</text>
+<text x="299" y="210" text-anchor="middle" font-size="16" fill="#6b7280">2</text>
+<rect x="340" y="120" width="58" height="58" rx="10" fill="#f9fafb" stroke="#d1d5db" stroke-width="2"/>
+<text x="369" y="158" text-anchor="middle" font-size="26" font-weight="bold" fill="#1f2937">c</text>
+<text x="369" y="210" text-anchor="middle" font-size="16" fill="#6b7280">3</text>
+<rect x="410" y="120" width="58" height="58" rx="10" fill="#f9fafb" stroke="#d1d5db" stroke-width="2"/>
+<text x="439" y="158" text-anchor="middle" font-size="26" font-weight="bold" fill="#1f2937">b</text>
+<text x="439" y="210" text-anchor="middle" font-size="16" fill="#6b7280">4</text>
+<rect x="480" y="120" width="58" height="58" rx="10" fill="#f9fafb" stroke="#d1d5db" stroke-width="2"/>
+<text x="509" y="158" text-anchor="middle" font-size="26" font-weight="bold" fill="#1f2937">a</text>
+<text x="509" y="210" text-anchor="middle" font-size="16" fill="#6b7280">5</text>
+<rect x="550" y="120" width="58" height="58" rx="10" fill="#f9fafb" stroke="#d1d5db" stroke-width="2"/>
+<text x="579" y="158" text-anchor="middle" font-size="26" font-weight="bold" fill="#1f2937">a</text>
+<text x="579" y="210" text-anchor="middle" font-size="16" fill="#6b7280">6</text>
+<rect x="620" y="120" width="58" height="58" rx="10" fill="#f9fafb" stroke="#d1d5db" stroke-width="2"/>
+<text x="649" y="158" text-anchor="middle" font-size="26" font-weight="bold" fill="#1f2937">c</text>
+<text x="649" y="210" text-anchor="middle" font-size="16" fill="#6b7280">7</text>
+<rect x="690" y="120" width="58" height="58" rx="10" fill="#f9fafb" stroke="#d1d5db" stroke-width="2"/>
+<text x="719" y="158" text-anchor="middle" font-size="26" font-weight="bold" fill="#1f2937">z</text>
+<text x="719" y="210" text-anchor="middle" font-size="16" fill="#6b7280">8</text>
+<text x="40" y="335" font-size="16" fill="#6b7280">set</text>
+<text x="40" y="355" font-size="13" fill="#6b7280">(HashSet)</text>
+<g opacity="1"><animate attributeName="opacity" values="1;0" keyTimes="0;0.1667" calcMode="discrete" dur="18s" repeatCount="indefinite"/>
+<text x="400" y="270" text-anchor="middle" font-size="18" fill="#1f2937">Старт: set пустой, идём по строке слева направо</text>
+<text x="130" y="350" font-size="16" fill="#6b7280">{ } пусто</text>
+<rect x="40" y="398" width="720" height="44" rx="10" fill="#2563eb" opacity="0.1"/>
+<text x="400" y="427" text-anchor="middle" font-size="19" font-weight="bold" fill="#2563eb">s = "abccbaacz"</text>
+<text x="770" y="462" text-anchor="end" font-size="11" fill="#6b7280">шаг 0 / 5</text>
+</g>
+<g opacity="0"><animate attributeName="opacity" values="0;1;0" keyTimes="0;0.1667;0.3333" calcMode="discrete" dur="18s" repeatCount="indefinite"/>
+<rect x="130" y="120" width="58" height="58" rx="10" fill="#fde68a" stroke="#d97706" stroke-width="3"/>
+<text x="159" y="158" text-anchor="middle" font-size="26" font-weight="bold" fill="#1f2937">a</text>
+<text x="159" y="92" text-anchor="middle" font-size="18" font-weight="bold" fill="#d97706">key</text>
+<path d="M159 98 L159 114 M153 108 L159 116 L165 108" stroke="#d97706" stroke-width="3" fill="none"/>
+<text x="400" y="270" text-anchor="middle" font-size="18" fill="#1f2937">i = 0: key = 'a' — есть ли 'a' в set?</text>
+<rect x="130" y="322" width="64" height="44" rx="8" fill="#e0e7ff" stroke="#d97706" stroke-width="3"/>
+<text x="162" y="351" text-anchor="middle" font-size="20" font-weight="bold" fill="#1f2937">'a'</text>
+<text x="162" y="382" text-anchor="middle" font-size="12" fill="#d97706">новое</text>
+<rect x="40" y="398" width="720" height="44" rx="10" fill="#c2410c" opacity="0.1"/>
+<text x="400" y="427" text-anchor="middle" font-size="19" font-weight="bold" fill="#c2410c">'a' нет в set → set.add('a')</text>
+<text x="770" y="462" text-anchor="end" font-size="11" fill="#6b7280">шаг 1 / 5</text>
+</g>
+<g opacity="0"><animate attributeName="opacity" values="0;1;0" keyTimes="0;0.3333;0.5" calcMode="discrete" dur="18s" repeatCount="indefinite"/>
+<rect x="130" y="120" width="58" height="58" rx="10" fill="#f3f4f6" stroke="#d1d5db" stroke-width="2"/>
+<text x="159" y="158" text-anchor="middle" font-size="26" font-weight="bold" fill="#1f2937">a</text>
+<rect x="200" y="120" width="58" height="58" rx="10" fill="#fde68a" stroke="#d97706" stroke-width="3"/>
+<text x="229" y="158" text-anchor="middle" font-size="26" font-weight="bold" fill="#1f2937">b</text>
+<text x="229" y="92" text-anchor="middle" font-size="18" font-weight="bold" fill="#d97706">key</text>
+<path d="M229 98 L229 114 M223 108 L229 116 L235 108" stroke="#d97706" stroke-width="3" fill="none"/>
+<text x="400" y="270" text-anchor="middle" font-size="18" fill="#1f2937">i = 1: key = 'b' — есть ли 'b' в set?</text>
+<rect x="130" y="322" width="64" height="44" rx="8" fill="#e0e7ff" stroke="#6366f1" stroke-width="1.5"/>
+<text x="162" y="351" text-anchor="middle" font-size="20" font-weight="bold" fill="#1f2937">'a'</text>
+<rect x="210" y="322" width="64" height="44" rx="8" fill="#e0e7ff" stroke="#d97706" stroke-width="3"/>
+<text x="242" y="351" text-anchor="middle" font-size="20" font-weight="bold" fill="#1f2937">'b'</text>
+<text x="242" y="382" text-anchor="middle" font-size="12" fill="#d97706">новое</text>
+<rect x="40" y="398" width="720" height="44" rx="10" fill="#c2410c" opacity="0.1"/>
+<text x="400" y="427" text-anchor="middle" font-size="19" font-weight="bold" fill="#c2410c">'b' нет в set → set.add('b')</text>
+<text x="770" y="462" text-anchor="end" font-size="11" fill="#6b7280">шаг 2 / 5</text>
+</g>
+<g opacity="0"><animate attributeName="opacity" values="0;1;0" keyTimes="0;0.5;0.6667" calcMode="discrete" dur="18s" repeatCount="indefinite"/>
+<rect x="130" y="120" width="58" height="58" rx="10" fill="#f3f4f6" stroke="#d1d5db" stroke-width="2"/>
+<text x="159" y="158" text-anchor="middle" font-size="26" font-weight="bold" fill="#1f2937">a</text>
+<rect x="200" y="120" width="58" height="58" rx="10" fill="#f3f4f6" stroke="#d1d5db" stroke-width="2"/>
+<text x="229" y="158" text-anchor="middle" font-size="26" font-weight="bold" fill="#1f2937">b</text>
+<rect x="270" y="120" width="58" height="58" rx="10" fill="#fde68a" stroke="#d97706" stroke-width="3"/>
+<text x="299" y="158" text-anchor="middle" font-size="26" font-weight="bold" fill="#1f2937">c</text>
+<text x="299" y="92" text-anchor="middle" font-size="18" font-weight="bold" fill="#d97706">key</text>
+<path d="M299 98 L299 114 M293 108 L299 116 L305 108" stroke="#d97706" stroke-width="3" fill="none"/>
+<text x="400" y="270" text-anchor="middle" font-size="18" fill="#1f2937">i = 2: key = 'c' — есть ли 'c' в set?</text>
+<rect x="130" y="322" width="64" height="44" rx="8" fill="#e0e7ff" stroke="#6366f1" stroke-width="1.5"/>
+<text x="162" y="351" text-anchor="middle" font-size="20" font-weight="bold" fill="#1f2937">'a'</text>
+<rect x="210" y="322" width="64" height="44" rx="8" fill="#e0e7ff" stroke="#6366f1" stroke-width="1.5"/>
+<text x="242" y="351" text-anchor="middle" font-size="20" font-weight="bold" fill="#1f2937">'b'</text>
+<rect x="290" y="322" width="64" height="44" rx="8" fill="#e0e7ff" stroke="#d97706" stroke-width="3"/>
+<text x="322" y="351" text-anchor="middle" font-size="20" font-weight="bold" fill="#1f2937">'c'</text>
+<text x="322" y="382" text-anchor="middle" font-size="12" fill="#d97706">новое</text>
+<rect x="40" y="398" width="720" height="44" rx="10" fill="#c2410c" opacity="0.1"/>
+<text x="400" y="427" text-anchor="middle" font-size="19" font-weight="bold" fill="#c2410c">'c' нет в set → set.add('c')</text>
+<text x="770" y="462" text-anchor="end" font-size="11" fill="#6b7280">шаг 3 / 5</text>
+</g>
+<g opacity="0"><animate attributeName="opacity" values="0;1;0" keyTimes="0;0.6667;0.8333" calcMode="discrete" dur="18s" repeatCount="indefinite"/>
+<rect x="130" y="120" width="58" height="58" rx="10" fill="#f3f4f6" stroke="#d1d5db" stroke-width="2"/>
+<text x="159" y="158" text-anchor="middle" font-size="26" font-weight="bold" fill="#1f2937">a</text>
+<rect x="200" y="120" width="58" height="58" rx="10" fill="#f3f4f6" stroke="#d1d5db" stroke-width="2"/>
+<text x="229" y="158" text-anchor="middle" font-size="26" font-weight="bold" fill="#1f2937">b</text>
+<rect x="270" y="120" width="58" height="58" rx="10" fill="#f3f4f6" stroke="#d1d5db" stroke-width="2"/>
+<text x="299" y="158" text-anchor="middle" font-size="26" font-weight="bold" fill="#1f2937">c</text>
+<rect x="270" y="120" width="58" height="58" rx="10" fill="#bbf7d0" stroke="#16a34a" stroke-width="3"/>
+<text x="299" y="158" text-anchor="middle" font-size="26" font-weight="bold" fill="#1f2937">c</text>
+<rect x="340" y="120" width="58" height="58" rx="10" fill="#bbf7d0" stroke="#16a34a" stroke-width="3"/>
+<text x="369" y="158" text-anchor="middle" font-size="26" font-weight="bold" fill="#1f2937">c</text>
+<text x="369" y="92" text-anchor="middle" font-size="18" font-weight="bold" fill="#d97706">key</text>
+<path d="M369 98 L369 114 M363 108 L369 116 L375 108" stroke="#d97706" stroke-width="3" fill="none"/>
+<text x="400" y="270" text-anchor="middle" font-size="18" fill="#1f2937">i = 3: key = 'c' — есть ли 'c' в set?</text>
+<rect x="130" y="322" width="64" height="44" rx="8" fill="#e0e7ff" stroke="#6366f1" stroke-width="1.5"/>
+<text x="162" y="351" text-anchor="middle" font-size="20" font-weight="bold" fill="#1f2937">'a'</text>
+<rect x="210" y="322" width="64" height="44" rx="8" fill="#e0e7ff" stroke="#6366f1" stroke-width="1.5"/>
+<text x="242" y="351" text-anchor="middle" font-size="20" font-weight="bold" fill="#1f2937">'b'</text>
+<rect x="290" y="322" width="64" height="44" rx="8" fill="#bbf7d0" stroke="#16a34a" stroke-width="3"/>
+<text x="322" y="351" text-anchor="middle" font-size="20" font-weight="bold" fill="#1f2937">'c'</text>
+<rect x="40" y="398" width="720" height="44" rx="10" fill="#16a34a" opacity="0.1"/>
+<text x="400" y="427" text-anchor="middle" font-size="19" font-weight="bold" fill="#16a34a">'c' уже есть в set! → return 'c'</text>
+<text x="770" y="462" text-anchor="end" font-size="11" fill="#6b7280">шаг 4 / 5</text>
+</g>
+<g opacity="0"><animate attributeName="opacity" values="0;1" keyTimes="0;0.8333" calcMode="discrete" dur="18s" repeatCount="indefinite"/>
+<rect x="130" y="120" width="58" height="58" rx="10" fill="#f3f4f6" stroke="#d1d5db" stroke-width="2"/>
+<text x="159" y="158" text-anchor="middle" font-size="26" font-weight="bold" fill="#1f2937">a</text>
+<rect x="200" y="120" width="58" height="58" rx="10" fill="#f3f4f6" stroke="#d1d5db" stroke-width="2"/>
+<text x="229" y="158" text-anchor="middle" font-size="26" font-weight="bold" fill="#1f2937">b</text>
+<rect x="270" y="120" width="58" height="58" rx="10" fill="#f3f4f6" stroke="#d1d5db" stroke-width="2"/>
+<text x="299" y="158" text-anchor="middle" font-size="26" font-weight="bold" fill="#1f2937">c</text>
+<rect x="270" y="120" width="58" height="58" rx="10" fill="#bbf7d0" stroke="#16a34a" stroke-width="3"/>
+<text x="299" y="158" text-anchor="middle" font-size="26" font-weight="bold" fill="#1f2937">c</text>
+<rect x="340" y="120" width="58" height="58" rx="10" fill="#bbf7d0" stroke="#16a34a" stroke-width="3"/>
+<text x="369" y="158" text-anchor="middle" font-size="26" font-weight="bold" fill="#1f2937">c</text>
+<text x="369" y="92" text-anchor="middle" font-size="18" font-weight="bold" fill="#d97706">key</text>
+<path d="M369 98 L369 114 M363 108 L369 116 L375 108" stroke="#d97706" stroke-width="3" fill="none"/>
+<text x="400" y="270" text-anchor="middle" font-size="18" fill="#1f2937">Ответ: 'c' — первая буква, встретившаяся второй раз</text>
+<rect x="130" y="322" width="64" height="44" rx="8" fill="#e0e7ff" stroke="#6366f1" stroke-width="1.5"/>
+<text x="162" y="351" text-anchor="middle" font-size="20" font-weight="bold" fill="#1f2937">'a'</text>
+<rect x="210" y="322" width="64" height="44" rx="8" fill="#e0e7ff" stroke="#6366f1" stroke-width="1.5"/>
+<text x="242" y="351" text-anchor="middle" font-size="20" font-weight="bold" fill="#1f2937">'b'</text>
+<rect x="290" y="322" width="64" height="44" rx="8" fill="#bbf7d0" stroke="#16a34a" stroke-width="3"/>
+<text x="322" y="351" text-anchor="middle" font-size="20" font-weight="bold" fill="#1f2937">'c'</text>
+<rect x="40" y="398" width="720" height="44" rx="10" fill="#16a34a" opacity="0.1"/>
+<text x="400" y="427" text-anchor="middle" font-size="19" font-weight="bold" fill="#16a34a">return 'c'</text>
+<text x="770" y="462" text-anchor="end" font-size="11" fill="#6b7280">шаг 5 / 5</text>
+</g>
+</svg>
