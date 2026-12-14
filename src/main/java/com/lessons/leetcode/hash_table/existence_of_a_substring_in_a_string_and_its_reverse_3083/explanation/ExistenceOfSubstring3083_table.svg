@@ -1,0 +1,230 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="470" viewBox="0 0 800 470" font-family="Arial, sans-serif" xmlns:c2pa="http://c2pa.org/manifest">
+<rect width="800" height="470" rx="16" fill="#ffffff" stroke="#d1d5db"/>
+<text x="400" y="40" text-anchor="middle" font-size="22" font-weight="bold" fill="#1f2937">Таблица пар seen: s = "abcba" (показаны буквы a, b, c)</text>
+<g opacity="1"><animate attributeName="opacity" values="1;0" keyTimes="0;0.2000" calcMode="discrete" dur="20s" repeatCount="indefinite"/>
+<text x="40" y="80" font-size="14" fill="#6b7280">строка s</text>
+<rect x="40" y="96" width="52" height="52" rx="10" fill="#f9fafb" stroke="#d1d5db" stroke-width="2"/>
+<text x="66" y="130" text-anchor="middle" font-size="24" font-weight="bold" fill="#1f2937">a</text>
+<text x="66" y="170" text-anchor="middle" font-size="13" fill="#6b7280">0</text>
+<rect x="102" y="96" width="52" height="52" rx="10" fill="#f9fafb" stroke="#d1d5db" stroke-width="2"/>
+<text x="128" y="130" text-anchor="middle" font-size="24" font-weight="bold" fill="#1f2937">b</text>
+<text x="128" y="170" text-anchor="middle" font-size="13" fill="#6b7280">1</text>
+<rect x="164" y="96" width="52" height="52" rx="10" fill="#f9fafb" stroke="#d1d5db" stroke-width="2"/>
+<text x="190" y="130" text-anchor="middle" font-size="24" font-weight="bold" fill="#1f2937">c</text>
+<text x="190" y="170" text-anchor="middle" font-size="13" fill="#6b7280">2</text>
+<rect x="226" y="96" width="52" height="52" rx="10" fill="#f9fafb" stroke="#d1d5db" stroke-width="2"/>
+<text x="252" y="130" text-anchor="middle" font-size="24" font-weight="bold" fill="#1f2937">b</text>
+<text x="252" y="170" text-anchor="middle" font-size="13" fill="#6b7280">3</text>
+<rect x="288" y="96" width="52" height="52" rx="10" fill="#f9fafb" stroke="#d1d5db" stroke-width="2"/>
+<text x="314" y="130" text-anchor="middle" font-size="24" font-weight="bold" fill="#1f2937">a</text>
+<text x="314" y="170" text-anchor="middle" font-size="13" fill="#6b7280">4</text>
+<text x="628" y="96" text-anchor="middle" font-size="14" fill="#6b7280">вторая буква пары (столбец)</text>
+<text x="556" y="120" text-anchor="middle" font-size="18" font-weight="bold" fill="#1f2937">a</text>
+<text x="628" y="120" text-anchor="middle" font-size="18" font-weight="bold" fill="#1f2937">b</text>
+<text x="700" y="120" text-anchor="middle" font-size="18" font-weight="bold" fill="#1f2937">c</text>
+<text x="504" y="172" text-anchor="end" font-size="18" font-weight="bold" fill="#1f2937">a</text>
+<text x="504" y="244" text-anchor="end" font-size="18" font-weight="bold" fill="#1f2937">b</text>
+<text x="504" y="316" text-anchor="end" font-size="18" font-weight="bold" fill="#1f2937">c</text>
+<text x="476" y="242" text-anchor="end" font-size="14" fill="#6b7280">первая буква</text>
+<text x="476" y="260" text-anchor="end" font-size="14" fill="#6b7280">пары (строка)</text>
+<rect x="520" y="130" width="66" height="66" rx="10" fill="#f9fafb" stroke="#d1d5db" stroke-width="2"/>
+<rect x="592" y="130" width="66" height="66" rx="10" fill="#f9fafb" stroke="#d1d5db" stroke-width="2"/>
+<rect x="664" y="130" width="66" height="66" rx="10" fill="#f9fafb" stroke="#d1d5db" stroke-width="2"/>
+<rect x="520" y="202" width="66" height="66" rx="10" fill="#f9fafb" stroke="#d1d5db" stroke-width="2"/>
+<rect x="592" y="202" width="66" height="66" rx="10" fill="#f9fafb" stroke="#d1d5db" stroke-width="2"/>
+<rect x="664" y="202" width="66" height="66" rx="10" fill="#f9fafb" stroke="#d1d5db" stroke-width="2"/>
+<rect x="520" y="274" width="66" height="66" rx="10" fill="#f9fafb" stroke="#d1d5db" stroke-width="2"/>
+<rect x="592" y="274" width="66" height="66" rx="10" fill="#f9fafb" stroke="#d1d5db" stroke-width="2"/>
+<rect x="664" y="274" width="66" height="66" rx="10" fill="#f9fafb" stroke="#d1d5db" stroke-width="2"/>
+<text x="40" y="225" font-size="14" fill="#6b7280">таблица seen:</text>
+<text x="40" y="245" font-size="14" fill="#6b7280">клетка [строка][столбец]</text>
+<text x="40" y="265" font-size="14" fill="#6b7280">= «видели такую пару»</text>
+<text x="400" y="372" text-anchor="middle" font-size="17" fill="#1f2937">Таблица пуста. Идём по парам соседних букв</text>
+<rect x="40" y="392" width="720" height="44" rx="10" fill="#2563eb" opacity="0.1"/>
+<text x="400" y="421" text-anchor="middle" font-size="19" font-weight="bold" fill="#2563eb">s = «abcba»: ищем пару и её зеркало</text>
+<text x="770" y="456" text-anchor="end" font-size="11" fill="#6b7280">шаг 0 / 4</text>
+</g>
+<g opacity="0"><animate attributeName="opacity" values="0;1;0" keyTimes="0;0.2000;0.4000" calcMode="discrete" dur="20s" repeatCount="indefinite"/>
+<text x="40" y="80" font-size="14" fill="#6b7280">строка s</text>
+<rect x="40" y="96" width="52" height="52" rx="10" fill="#fde68a" stroke="#d97706" stroke-width="3"/>
+<text x="66" y="130" text-anchor="middle" font-size="24" font-weight="bold" fill="#1f2937">a</text>
+<text x="66" y="170" text-anchor="middle" font-size="13" fill="#6b7280">0</text>
+<rect x="102" y="96" width="52" height="52" rx="10" fill="#fde68a" stroke="#d97706" stroke-width="3"/>
+<text x="128" y="130" text-anchor="middle" font-size="24" font-weight="bold" fill="#1f2937">b</text>
+<text x="128" y="170" text-anchor="middle" font-size="13" fill="#6b7280">1</text>
+<rect x="164" y="96" width="52" height="52" rx="10" fill="#f9fafb" stroke="#d1d5db" stroke-width="2"/>
+<text x="190" y="130" text-anchor="middle" font-size="24" font-weight="bold" fill="#1f2937">c</text>
+<text x="190" y="170" text-anchor="middle" font-size="13" fill="#6b7280">2</text>
+<rect x="226" y="96" width="52" height="52" rx="10" fill="#f9fafb" stroke="#d1d5db" stroke-width="2"/>
+<text x="252" y="130" text-anchor="middle" font-size="24" font-weight="bold" fill="#1f2937">b</text>
+<text x="252" y="170" text-anchor="middle" font-size="13" fill="#6b7280">3</text>
+<rect x="288" y="96" width="52" height="52" rx="10" fill="#f9fafb" stroke="#d1d5db" stroke-width="2"/>
+<text x="314" y="130" text-anchor="middle" font-size="24" font-weight="bold" fill="#1f2937">a</text>
+<text x="314" y="170" text-anchor="middle" font-size="13" fill="#6b7280">4</text>
+<text x="628" y="96" text-anchor="middle" font-size="14" fill="#6b7280">вторая буква пары (столбец)</text>
+<text x="556" y="120" text-anchor="middle" font-size="18" font-weight="bold" fill="#1f2937">a</text>
+<text x="628" y="120" text-anchor="middle" font-size="18" font-weight="bold" fill="#1f2937">b</text>
+<text x="700" y="120" text-anchor="middle" font-size="18" font-weight="bold" fill="#1f2937">c</text>
+<text x="504" y="172" text-anchor="end" font-size="18" font-weight="bold" fill="#1f2937">a</text>
+<text x="504" y="244" text-anchor="end" font-size="18" font-weight="bold" fill="#1f2937">b</text>
+<text x="504" y="316" text-anchor="end" font-size="18" font-weight="bold" fill="#1f2937">c</text>
+<text x="476" y="242" text-anchor="end" font-size="14" fill="#6b7280">первая буква</text>
+<text x="476" y="260" text-anchor="end" font-size="14" fill="#6b7280">пары (строка)</text>
+<rect x="520" y="130" width="66" height="66" rx="10" fill="#f9fafb" stroke="#d1d5db" stroke-width="2"/>
+<rect x="592" y="130" width="66" height="66" rx="10" fill="#fde68a" stroke="#d97706" stroke-width="3"/>
+<text x="625" y="173" text-anchor="middle" font-size="28" font-weight="bold" fill="#1f2937">+</text>
+<rect x="664" y="130" width="66" height="66" rx="10" fill="#f9fafb" stroke="#d1d5db" stroke-width="2"/>
+<rect x="520" y="202" width="66" height="66" rx="10" fill="#f9fafb" stroke="#c2410c" stroke-width="3" stroke-dasharray="6 4"/>
+<text x="553" y="245" text-anchor="middle" font-size="28" font-weight="bold" fill="#c2410c">?</text>
+<rect x="592" y="202" width="66" height="66" rx="10" fill="#f9fafb" stroke="#d1d5db" stroke-width="2"/>
+<rect x="664" y="202" width="66" height="66" rx="10" fill="#f9fafb" stroke="#d1d5db" stroke-width="2"/>
+<rect x="520" y="274" width="66" height="66" rx="10" fill="#f9fafb" stroke="#d1d5db" stroke-width="2"/>
+<rect x="592" y="274" width="66" height="66" rx="10" fill="#f9fafb" stroke="#d1d5db" stroke-width="2"/>
+<rect x="664" y="274" width="66" height="66" rx="10" fill="#f9fafb" stroke="#d1d5db" stroke-width="2"/>
+<text x="40" y="225" font-size="14" fill="#6b7280">таблица seen:</text>
+<text x="40" y="245" font-size="14" fill="#6b7280">клетка [строка][столбец]</text>
+<text x="40" y="265" font-size="14" fill="#6b7280">= «видели такую пару»</text>
+<text x="400" y="372" text-anchor="middle" font-size="17" fill="#1f2937">i = 0: пара «ab» → отмечаем [a][b]. Зеркало «ba» лежит в [b][a]: пусто</text>
+<rect x="40" y="392" width="720" height="44" rx="10" fill="#c2410c" opacity="0.1"/>
+<text x="400" y="421" text-anchor="middle" font-size="19" font-weight="bold" fill="#c2410c">зеркала нет → идём дальше</text>
+<text x="770" y="456" text-anchor="end" font-size="11" fill="#6b7280">шаг 1 / 4</text>
+</g>
+<g opacity="0"><animate attributeName="opacity" values="0;1;0" keyTimes="0;0.4000;0.6000" calcMode="discrete" dur="20s" repeatCount="indefinite"/>
+<text x="40" y="80" font-size="14" fill="#6b7280">строка s</text>
+<rect x="40" y="96" width="52" height="52" rx="10" fill="#f9fafb" stroke="#d1d5db" stroke-width="2"/>
+<text x="66" y="130" text-anchor="middle" font-size="24" font-weight="bold" fill="#1f2937">a</text>
+<text x="66" y="170" text-anchor="middle" font-size="13" fill="#6b7280">0</text>
+<rect x="102" y="96" width="52" height="52" rx="10" fill="#fde68a" stroke="#d97706" stroke-width="3"/>
+<text x="128" y="130" text-anchor="middle" font-size="24" font-weight="bold" fill="#1f2937">b</text>
+<text x="128" y="170" text-anchor="middle" font-size="13" fill="#6b7280">1</text>
+<rect x="164" y="96" width="52" height="52" rx="10" fill="#fde68a" stroke="#d97706" stroke-width="3"/>
+<text x="190" y="130" text-anchor="middle" font-size="24" font-weight="bold" fill="#1f2937">c</text>
+<text x="190" y="170" text-anchor="middle" font-size="13" fill="#6b7280">2</text>
+<rect x="226" y="96" width="52" height="52" rx="10" fill="#f9fafb" stroke="#d1d5db" stroke-width="2"/>
+<text x="252" y="130" text-anchor="middle" font-size="24" font-weight="bold" fill="#1f2937">b</text>
+<text x="252" y="170" text-anchor="middle" font-size="13" fill="#6b7280">3</text>
+<rect x="288" y="96" width="52" height="52" rx="10" fill="#f9fafb" stroke="#d1d5db" stroke-width="2"/>
+<text x="314" y="130" text-anchor="middle" font-size="24" font-weight="bold" fill="#1f2937">a</text>
+<text x="314" y="170" text-anchor="middle" font-size="13" fill="#6b7280">4</text>
+<text x="628" y="96" text-anchor="middle" font-size="14" fill="#6b7280">вторая буква пары (столбец)</text>
+<text x="556" y="120" text-anchor="middle" font-size="18" font-weight="bold" fill="#1f2937">a</text>
+<text x="628" y="120" text-anchor="middle" font-size="18" font-weight="bold" fill="#1f2937">b</text>
+<text x="700" y="120" text-anchor="middle" font-size="18" font-weight="bold" fill="#1f2937">c</text>
+<text x="504" y="172" text-anchor="end" font-size="18" font-weight="bold" fill="#1f2937">a</text>
+<text x="504" y="244" text-anchor="end" font-size="18" font-weight="bold" fill="#1f2937">b</text>
+<text x="504" y="316" text-anchor="end" font-size="18" font-weight="bold" fill="#1f2937">c</text>
+<text x="476" y="242" text-anchor="end" font-size="14" fill="#6b7280">первая буква</text>
+<text x="476" y="260" text-anchor="end" font-size="14" fill="#6b7280">пары (строка)</text>
+<rect x="520" y="130" width="66" height="66" rx="10" fill="#f9fafb" stroke="#d1d5db" stroke-width="2"/>
+<rect x="592" y="130" width="66" height="66" rx="10" fill="#bfdbfe" stroke="#2563eb" stroke-width="2"/>
+<text x="625" y="173" text-anchor="middle" font-size="28" font-weight="bold" fill="#1f2937">+</text>
+<rect x="664" y="130" width="66" height="66" rx="10" fill="#f9fafb" stroke="#d1d5db" stroke-width="2"/>
+<rect x="520" y="202" width="66" height="66" rx="10" fill="#f9fafb" stroke="#d1d5db" stroke-width="2"/>
+<rect x="592" y="202" width="66" height="66" rx="10" fill="#f9fafb" stroke="#d1d5db" stroke-width="2"/>
+<rect x="664" y="202" width="66" height="66" rx="10" fill="#fde68a" stroke="#d97706" stroke-width="3"/>
+<text x="697" y="245" text-anchor="middle" font-size="28" font-weight="bold" fill="#1f2937">+</text>
+<rect x="520" y="274" width="66" height="66" rx="10" fill="#f9fafb" stroke="#d1d5db" stroke-width="2"/>
+<rect x="592" y="274" width="66" height="66" rx="10" fill="#f9fafb" stroke="#c2410c" stroke-width="3" stroke-dasharray="6 4"/>
+<text x="625" y="317" text-anchor="middle" font-size="28" font-weight="bold" fill="#c2410c">?</text>
+<rect x="664" y="274" width="66" height="66" rx="10" fill="#f9fafb" stroke="#d1d5db" stroke-width="2"/>
+<text x="40" y="225" font-size="14" fill="#6b7280">таблица seen:</text>
+<text x="40" y="245" font-size="14" fill="#6b7280">клетка [строка][столбец]</text>
+<text x="40" y="265" font-size="14" fill="#6b7280">= «видели такую пару»</text>
+<text x="400" y="372" text-anchor="middle" font-size="17" fill="#1f2937">i = 1: пара «bc» → отмечаем [b][c]. Зеркало «cb» лежит в [c][b]: пусто</text>
+<rect x="40" y="392" width="720" height="44" rx="10" fill="#c2410c" opacity="0.1"/>
+<text x="400" y="421" text-anchor="middle" font-size="19" font-weight="bold" fill="#c2410c">зеркала нет → идём дальше</text>
+<text x="770" y="456" text-anchor="end" font-size="11" fill="#6b7280">шаг 2 / 4</text>
+</g>
+<g opacity="0"><animate attributeName="opacity" values="0;1;0" keyTimes="0;0.6000;0.8000" calcMode="discrete" dur="20s" repeatCount="indefinite"/>
+<text x="40" y="80" font-size="14" fill="#6b7280">строка s</text>
+<rect x="40" y="96" width="52" height="52" rx="10" fill="#f9fafb" stroke="#d1d5db" stroke-width="2"/>
+<text x="66" y="130" text-anchor="middle" font-size="24" font-weight="bold" fill="#1f2937">a</text>
+<text x="66" y="170" text-anchor="middle" font-size="13" fill="#6b7280">0</text>
+<rect x="102" y="96" width="52" height="52" rx="10" fill="#f9fafb" stroke="#d1d5db" stroke-width="2"/>
+<text x="128" y="130" text-anchor="middle" font-size="24" font-weight="bold" fill="#1f2937">b</text>
+<text x="128" y="170" text-anchor="middle" font-size="13" fill="#6b7280">1</text>
+<rect x="164" y="96" width="52" height="52" rx="10" fill="#fde68a" stroke="#d97706" stroke-width="3"/>
+<text x="190" y="130" text-anchor="middle" font-size="24" font-weight="bold" fill="#1f2937">c</text>
+<text x="190" y="170" text-anchor="middle" font-size="13" fill="#6b7280">2</text>
+<rect x="226" y="96" width="52" height="52" rx="10" fill="#fde68a" stroke="#d97706" stroke-width="3"/>
+<text x="252" y="130" text-anchor="middle" font-size="24" font-weight="bold" fill="#1f2937">b</text>
+<text x="252" y="170" text-anchor="middle" font-size="13" fill="#6b7280">3</text>
+<rect x="288" y="96" width="52" height="52" rx="10" fill="#f9fafb" stroke="#d1d5db" stroke-width="2"/>
+<text x="314" y="130" text-anchor="middle" font-size="24" font-weight="bold" fill="#1f2937">a</text>
+<text x="314" y="170" text-anchor="middle" font-size="13" fill="#6b7280">4</text>
+<text x="628" y="96" text-anchor="middle" font-size="14" fill="#6b7280">вторая буква пары (столбец)</text>
+<text x="556" y="120" text-anchor="middle" font-size="18" font-weight="bold" fill="#1f2937">a</text>
+<text x="628" y="120" text-anchor="middle" font-size="18" font-weight="bold" fill="#1f2937">b</text>
+<text x="700" y="120" text-anchor="middle" font-size="18" font-weight="bold" fill="#1f2937">c</text>
+<text x="504" y="172" text-anchor="end" font-size="18" font-weight="bold" fill="#1f2937">a</text>
+<text x="504" y="244" text-anchor="end" font-size="18" font-weight="bold" fill="#1f2937">b</text>
+<text x="504" y="316" text-anchor="end" font-size="18" font-weight="bold" fill="#1f2937">c</text>
+<text x="476" y="242" text-anchor="end" font-size="14" fill="#6b7280">первая буква</text>
+<text x="476" y="260" text-anchor="end" font-size="14" fill="#6b7280">пары (строка)</text>
+<rect x="520" y="130" width="66" height="66" rx="10" fill="#f9fafb" stroke="#d1d5db" stroke-width="2"/>
+<rect x="592" y="130" width="66" height="66" rx="10" fill="#bfdbfe" stroke="#2563eb" stroke-width="2"/>
+<text x="625" y="173" text-anchor="middle" font-size="28" font-weight="bold" fill="#1f2937">+</text>
+<rect x="664" y="130" width="66" height="66" rx="10" fill="#f9fafb" stroke="#d1d5db" stroke-width="2"/>
+<rect x="520" y="202" width="66" height="66" rx="10" fill="#f9fafb" stroke="#d1d5db" stroke-width="2"/>
+<rect x="592" y="202" width="66" height="66" rx="10" fill="#f9fafb" stroke="#d1d5db" stroke-width="2"/>
+<rect x="664" y="202" width="66" height="66" rx="10" fill="#bbf7d0" stroke="#16a34a" stroke-width="4"/>
+<text x="697" y="245" text-anchor="middle" font-size="28" font-weight="bold" fill="#1f2937">+</text>
+<rect x="520" y="274" width="66" height="66" rx="10" fill="#f9fafb" stroke="#d1d5db" stroke-width="2"/>
+<rect x="592" y="274" width="66" height="66" rx="10" fill="#fde68a" stroke="#d97706" stroke-width="3"/>
+<text x="625" y="317" text-anchor="middle" font-size="28" font-weight="bold" fill="#1f2937">+</text>
+<rect x="664" y="274" width="66" height="66" rx="10" fill="#f9fafb" stroke="#d1d5db" stroke-width="2"/>
+<text x="40" y="225" font-size="14" fill="#6b7280">таблица seen:</text>
+<text x="40" y="245" font-size="14" fill="#6b7280">клетка [строка][столбец]</text>
+<text x="40" y="265" font-size="14" fill="#6b7280">= «видели такую пару»</text>
+<text x="400" y="372" text-anchor="middle" font-size="17" fill="#1f2937">i = 2: пара «cb» → отмечаем [c][b]. Зеркало «bc» в [b][c]: уже отмечено</text>
+<rect x="40" y="392" width="720" height="44" rx="10" fill="#16a34a" opacity="0.1"/>
+<text x="400" y="421" text-anchor="middle" font-size="19" font-weight="bold" fill="#16a34a">зеркало найдено → return true</text>
+<text x="770" y="456" text-anchor="end" font-size="11" fill="#6b7280">шаг 3 / 4</text>
+</g>
+<g opacity="0"><animate attributeName="opacity" values="0;1" keyTimes="0;0.8000" calcMode="discrete" dur="20s" repeatCount="indefinite"/>
+<text x="40" y="80" font-size="14" fill="#6b7280">строка s</text>
+<rect x="40" y="96" width="52" height="52" rx="10" fill="#f9fafb" stroke="#d1d5db" stroke-width="2"/>
+<text x="66" y="130" text-anchor="middle" font-size="24" font-weight="bold" fill="#1f2937">a</text>
+<text x="66" y="170" text-anchor="middle" font-size="13" fill="#6b7280">0</text>
+<rect x="102" y="96" width="52" height="52" rx="10" fill="#f9fafb" stroke="#d1d5db" stroke-width="2"/>
+<text x="128" y="130" text-anchor="middle" font-size="24" font-weight="bold" fill="#1f2937">b</text>
+<text x="128" y="170" text-anchor="middle" font-size="13" fill="#6b7280">1</text>
+<rect x="164" y="96" width="52" height="52" rx="10" fill="#fde68a" stroke="#d97706" stroke-width="3"/>
+<text x="190" y="130" text-anchor="middle" font-size="24" font-weight="bold" fill="#1f2937">c</text>
+<text x="190" y="170" text-anchor="middle" font-size="13" fill="#6b7280">2</text>
+<rect x="226" y="96" width="52" height="52" rx="10" fill="#fde68a" stroke="#d97706" stroke-width="3"/>
+<text x="252" y="130" text-anchor="middle" font-size="24" font-weight="bold" fill="#1f2937">b</text>
+<text x="252" y="170" text-anchor="middle" font-size="13" fill="#6b7280">3</text>
+<rect x="288" y="96" width="52" height="52" rx="10" fill="#f9fafb" stroke="#d1d5db" stroke-width="2"/>
+<text x="314" y="130" text-anchor="middle" font-size="24" font-weight="bold" fill="#1f2937">a</text>
+<text x="314" y="170" text-anchor="middle" font-size="13" fill="#6b7280">4</text>
+<text x="628" y="96" text-anchor="middle" font-size="14" fill="#6b7280">вторая буква пары (столбец)</text>
+<text x="556" y="120" text-anchor="middle" font-size="18" font-weight="bold" fill="#1f2937">a</text>
+<text x="628" y="120" text-anchor="middle" font-size="18" font-weight="bold" fill="#1f2937">b</text>
+<text x="700" y="120" text-anchor="middle" font-size="18" font-weight="bold" fill="#1f2937">c</text>
+<text x="504" y="172" text-anchor="end" font-size="18" font-weight="bold" fill="#1f2937">a</text>
+<text x="504" y="244" text-anchor="end" font-size="18" font-weight="bold" fill="#1f2937">b</text>
+<text x="504" y="316" text-anchor="end" font-size="18" font-weight="bold" fill="#1f2937">c</text>
+<text x="476" y="242" text-anchor="end" font-size="14" fill="#6b7280">первая буква</text>
+<text x="476" y="260" text-anchor="end" font-size="14" fill="#6b7280">пары (строка)</text>
+<rect x="520" y="130" width="66" height="66" rx="10" fill="#f9fafb" stroke="#d1d5db" stroke-width="2"/>
+<rect x="592" y="130" width="66" height="66" rx="10" fill="#bfdbfe" stroke="#2563eb" stroke-width="2"/>
+<text x="625" y="173" text-anchor="middle" font-size="28" font-weight="bold" fill="#1f2937">+</text>
+<rect x="664" y="130" width="66" height="66" rx="10" fill="#f9fafb" stroke="#d1d5db" stroke-width="2"/>
+<rect x="520" y="202" width="66" height="66" rx="10" fill="#f9fafb" stroke="#d1d5db" stroke-width="2"/>
+<rect x="592" y="202" width="66" height="66" rx="10" fill="#f9fafb" stroke="#d1d5db" stroke-width="2"/>
+<rect x="664" y="202" width="66" height="66" rx="10" fill="#bbf7d0" stroke="#16a34a" stroke-width="4"/>
+<text x="697" y="245" text-anchor="middle" font-size="28" font-weight="bold" fill="#1f2937">+</text>
+<rect x="520" y="274" width="66" height="66" rx="10" fill="#f9fafb" stroke="#d1d5db" stroke-width="2"/>
+<rect x="592" y="274" width="66" height="66" rx="10" fill="#bfdbfe" stroke="#2563eb" stroke-width="2"/>
+<text x="625" y="317" text-anchor="middle" font-size="28" font-weight="bold" fill="#1f2937">+</text>
+<rect x="664" y="274" width="66" height="66" rx="10" fill="#f9fafb" stroke="#d1d5db" stroke-width="2"/>
+<text x="40" y="225" font-size="14" fill="#6b7280">таблица seen:</text>
+<text x="40" y="245" font-size="14" fill="#6b7280">клетка [строка][столбец]</text>
+<text x="40" y="265" font-size="14" fill="#6b7280">= «видели такую пару»</text>
+<text x="400" y="372" text-anchor="middle" font-size="17" fill="#1f2937">Пары «bc» и «cb» симметричны относительно диагонали таблицы</text>
+<rect x="40" y="392" width="720" height="44" rx="10" fill="#16a34a" opacity="0.1"/>
+<text x="400" y="421" text-anchor="middle" font-size="19" font-weight="bold" fill="#16a34a">return true</text>
+<text x="770" y="456" text-anchor="end" font-size="11" fill="#6b7280">шаг 4 / 4</text>
+</g>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTpmOWZjNjUwNC05ZThjLTQ0NDEtYjljNy1iODZmODNlZjE4ZWYAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaM+SQRVpeXhw+uQkz/3kgJcAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDplNTA3ZmQwOS0xZTBiLTQzNGEtOWYyNC02ZTA2MzBlMjYyYjFscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNoo6gcTJbAeMzOX9aRdijh1AAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggZN0SXNF7/PSjwRl2zZddmLC35xwGjGOtmiMY77pNkDekZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaARcpqPNdOIFaLuR2hJHiH4AAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIF/TgpbZj5hO/O4Wh96Spd+i2Y7qXjPj6qF95p1mdelEZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GVnsZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOmY5ZmM2NTA0LTllOGMtNDQ0MS1iOWM3LWI4NmY4M2VmMThlZi9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOmMzODI5Y2YzLTJhNDUtNDE0My1hMmQ4LTQ3NzE2ZGRmZGVkMHJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCBk3RJc0Xv89KPBGXbNl12YsLfnHAaMY62aIxjvuk2QN6JjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggvWq3BDPWdCPlnxkz5dDU2PldI4fCntQmAOEyUJr8GBaiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggMkpxNC3kpDRgvc00RNH92hyqyVVHNs2KHHnf2/5wb2J0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQPjKh5A7HxYNKKmoLAVgel3IT9dyvK0FLm0ZsbhiUES8y3MGbhoTGfVzMfBK9UlIvOzvFYC+94yW/PYIylPVNuY=</c2pa:manifest></metadata></svg>
