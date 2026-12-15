@@ -1,0 +1,126 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="860" viewBox="0 0 800 860" font-family="Arial, sans-serif" xmlns:c2pa="http://c2pa.org/manifest">
+<rect width="800" height="860" rx="16" fill="#ffffff" stroke="#d1d5db"/>
+<text x="400" y="38" text-anchor="middle" font-size="22" fill="#1f2937" font-weight="bold">Binary Search: середина и границы mid − 1 / mid + 1</text>
+<text x="40" y="80" text-anchor="start" font-size="17" fill="#2563eb" font-weight="bold">1. Где середина: mid = left + (right − left) / 2  (деление целое, вниз)</text>
+<rect x="60" y="100" width="56" height="46" rx="9" fill="#f9fafb" stroke="#d1d5db" stroke-width="2"/>
+<text x="88" y="131" text-anchor="middle" font-size="20" font-weight="bold" fill="#1f2937">2</text>
+<text x="88" y="164" text-anchor="middle" font-size="12" fill="#6b7280">0</text>
+<rect x="126" y="100" width="56" height="46" rx="9" fill="#f9fafb" stroke="#d1d5db" stroke-width="2"/>
+<text x="154" y="131" text-anchor="middle" font-size="20" font-weight="bold" fill="#1f2937">5</text>
+<text x="154" y="164" text-anchor="middle" font-size="12" fill="#6b7280">1</text>
+<rect x="192" y="100" width="56" height="46" rx="9" fill="#f9fafb" stroke="#d1d5db" stroke-width="2"/>
+<text x="220" y="131" text-anchor="middle" font-size="20" font-weight="bold" fill="#1f2937">8</text>
+<text x="220" y="164" text-anchor="middle" font-size="12" fill="#6b7280">2</text>
+<rect x="258" y="100" width="56" height="46" rx="9" fill="#fde68a" stroke="#d97706" stroke-width="3"/>
+<text x="286" y="131" text-anchor="middle" font-size="20" font-weight="bold" fill="#1f2937">12</text>
+<text x="286" y="164" text-anchor="middle" font-size="12" fill="#6b7280">3</text>
+<rect x="324" y="100" width="56" height="46" rx="9" fill="#f9fafb" stroke="#d1d5db" stroke-width="2"/>
+<text x="352" y="131" text-anchor="middle" font-size="20" font-weight="bold" fill="#1f2937">16</text>
+<text x="352" y="164" text-anchor="middle" font-size="12" fill="#6b7280">4</text>
+<rect x="390" y="100" width="56" height="46" rx="9" fill="#f9fafb" stroke="#d1d5db" stroke-width="2"/>
+<text x="418" y="131" text-anchor="middle" font-size="20" font-weight="bold" fill="#1f2937">23</text>
+<text x="418" y="164" text-anchor="middle" font-size="12" fill="#6b7280">5</text>
+<rect x="456" y="100" width="56" height="46" rx="9" fill="#f9fafb" stroke="#d1d5db" stroke-width="2"/>
+<text x="484" y="131" text-anchor="middle" font-size="20" font-weight="bold" fill="#1f2937">38</text>
+<text x="484" y="164" text-anchor="middle" font-size="12" fill="#6b7280">6</text>
+<text x="532" y="118" text-anchor="start" font-size="14" fill="#1f2937">7 клеток (нечётно):</text>
+<text x="532" y="137" text-anchor="start" font-size="14" fill="#1f2937">mid ровно по центру</text>
+<text x="532" y="156" text-anchor="start" font-size="14" fill="#6b7280">0 + (6 − 0) / 2 = 3</text>
+<rect x="60" y="190" width="56" height="46" rx="9" fill="#f9fafb" stroke="#d1d5db" stroke-width="2"/>
+<text x="88" y="221" text-anchor="middle" font-size="20" font-weight="bold" fill="#1f2937">2</text>
+<text x="88" y="254" text-anchor="middle" font-size="12" fill="#6b7280">0</text>
+<rect x="126" y="190" width="56" height="46" rx="9" fill="#f9fafb" stroke="#d1d5db" stroke-width="2"/>
+<text x="154" y="221" text-anchor="middle" font-size="20" font-weight="bold" fill="#1f2937">5</text>
+<text x="154" y="254" text-anchor="middle" font-size="12" fill="#6b7280">1</text>
+<rect x="192" y="190" width="56" height="46" rx="9" fill="#fde68a" stroke="#d97706" stroke-width="3"/>
+<text x="220" y="221" text-anchor="middle" font-size="20" font-weight="bold" fill="#1f2937">8</text>
+<text x="220" y="254" text-anchor="middle" font-size="12" fill="#6b7280">2</text>
+<rect x="258" y="190" width="56" height="46" rx="9" fill="#f9fafb" stroke="#d1d5db" stroke-width="2"/>
+<text x="286" y="221" text-anchor="middle" font-size="20" font-weight="bold" fill="#1f2937">12</text>
+<text x="286" y="254" text-anchor="middle" font-size="12" fill="#6b7280">3</text>
+<rect x="324" y="190" width="56" height="46" rx="9" fill="#f9fafb" stroke="#d1d5db" stroke-width="2"/>
+<text x="352" y="221" text-anchor="middle" font-size="20" font-weight="bold" fill="#1f2937">16</text>
+<text x="352" y="254" text-anchor="middle" font-size="12" fill="#6b7280">4</text>
+<rect x="390" y="190" width="56" height="46" rx="9" fill="#f9fafb" stroke="#d1d5db" stroke-width="2"/>
+<text x="418" y="221" text-anchor="middle" font-size="20" font-weight="bold" fill="#1f2937">23</text>
+<text x="418" y="254" text-anchor="middle" font-size="12" fill="#6b7280">5</text>
+<text x="466" y="208" text-anchor="start" font-size="14" fill="#1f2937">6 клеток (чётно): берётся</text>
+<text x="466" y="227" text-anchor="start" font-size="14" fill="#1f2937">левая из двух средних</text>
+<text x="466" y="246" text-anchor="start" font-size="14" fill="#6b7280">0 + (5 − 0) / 2 = 2   (а не 2,5)</text>
+<line x1="30" y1="278" x2="770" y2="278" stroke="#e5e7eb"/>
+<text x="40" y="308" text-anchor="start" font-size="17" fill="#2563eb" font-weight="bold">2. Почему mid + 1 и mid − 1: элемент mid уже проверен, его не оставляем</text>
+<text x="40" y="336" text-anchor="start" font-size="15" fill="#1f2937" font-weight="bold">Если nums[mid] &lt; target: target правее</text>
+<rect x="60" y="346" width="56" height="46" rx="9" fill="#e5e7eb" stroke="#d1d5db" stroke-width="2"/>
+<text x="88" y="377" text-anchor="middle" font-size="20" font-weight="bold" fill="#9ca3af">2</text>
+<text x="88" y="410" text-anchor="middle" font-size="12" fill="#6b7280">0</text>
+<rect x="126" y="346" width="56" height="46" rx="9" fill="#e5e7eb" stroke="#d1d5db" stroke-width="2"/>
+<text x="154" y="377" text-anchor="middle" font-size="20" font-weight="bold" fill="#9ca3af">5</text>
+<text x="154" y="410" text-anchor="middle" font-size="12" fill="#6b7280">1</text>
+<rect x="192" y="346" width="56" height="46" rx="9" fill="#e5e7eb" stroke="#d1d5db" stroke-width="2"/>
+<text x="220" y="377" text-anchor="middle" font-size="20" font-weight="bold" fill="#9ca3af">8</text>
+<text x="220" y="410" text-anchor="middle" font-size="12" fill="#6b7280">2</text>
+<rect x="258" y="346" width="56" height="46" rx="9" fill="#fde68a" stroke="#d97706" stroke-width="3"/>
+<text x="286" y="377" text-anchor="middle" font-size="20" font-weight="bold" fill="#1f2937">12</text>
+<text x="286" y="410" text-anchor="middle" font-size="12" fill="#6b7280">3</text>
+<rect x="324" y="346" width="56" height="46" rx="9" fill="#f9fafb" stroke="#d1d5db" stroke-width="2"/>
+<text x="352" y="377" text-anchor="middle" font-size="20" font-weight="bold" fill="#1f2937">16</text>
+<text x="352" y="410" text-anchor="middle" font-size="12" fill="#6b7280">4</text>
+<rect x="390" y="346" width="56" height="46" rx="9" fill="#f9fafb" stroke="#d1d5db" stroke-width="2"/>
+<text x="418" y="377" text-anchor="middle" font-size="20" font-weight="bold" fill="#1f2937">23</text>
+<text x="418" y="410" text-anchor="middle" font-size="12" fill="#6b7280">5</text>
+<rect x="456" y="346" width="56" height="46" rx="9" fill="#f9fafb" stroke="#d1d5db" stroke-width="2"/>
+<text x="484" y="377" text-anchor="middle" font-size="20" font-weight="bold" fill="#1f2937">38</text>
+<text x="484" y="410" text-anchor="middle" font-size="12" fill="#6b7280">6</text>
+<rect x="60" y="420" width="254" height="7" rx="3" fill="#6b7280" opacity="0.3"/>
+<text x="187" y="444" text-anchor="middle" font-size="14" fill="#6b7280">отброшено вместе с mid</text>
+<rect x="324" y="420" width="188" height="7" rx="3" fill="#2563eb" opacity="0.3"/>
+<text x="418" y="444" text-anchor="middle" font-size="14" fill="#2563eb">новый участок: left = mid + 1 = 4</text>
+<text x="40" y="484" text-anchor="start" font-size="15" fill="#1f2937" font-weight="bold">Если nums[mid] &gt; target: target левее</text>
+<rect x="60" y="494" width="56" height="46" rx="9" fill="#f9fafb" stroke="#d1d5db" stroke-width="2"/>
+<text x="88" y="525" text-anchor="middle" font-size="20" font-weight="bold" fill="#1f2937">2</text>
+<text x="88" y="558" text-anchor="middle" font-size="12" fill="#6b7280">0</text>
+<rect x="126" y="494" width="56" height="46" rx="9" fill="#f9fafb" stroke="#d1d5db" stroke-width="2"/>
+<text x="154" y="525" text-anchor="middle" font-size="20" font-weight="bold" fill="#1f2937">5</text>
+<text x="154" y="558" text-anchor="middle" font-size="12" fill="#6b7280">1</text>
+<rect x="192" y="494" width="56" height="46" rx="9" fill="#f9fafb" stroke="#d1d5db" stroke-width="2"/>
+<text x="220" y="525" text-anchor="middle" font-size="20" font-weight="bold" fill="#1f2937">8</text>
+<text x="220" y="558" text-anchor="middle" font-size="12" fill="#6b7280">2</text>
+<rect x="258" y="494" width="56" height="46" rx="9" fill="#fde68a" stroke="#d97706" stroke-width="3"/>
+<text x="286" y="525" text-anchor="middle" font-size="20" font-weight="bold" fill="#1f2937">12</text>
+<text x="286" y="558" text-anchor="middle" font-size="12" fill="#6b7280">3</text>
+<rect x="324" y="494" width="56" height="46" rx="9" fill="#e5e7eb" stroke="#d1d5db" stroke-width="2"/>
+<text x="352" y="525" text-anchor="middle" font-size="20" font-weight="bold" fill="#9ca3af">16</text>
+<text x="352" y="558" text-anchor="middle" font-size="12" fill="#6b7280">4</text>
+<rect x="390" y="494" width="56" height="46" rx="9" fill="#e5e7eb" stroke="#d1d5db" stroke-width="2"/>
+<text x="418" y="525" text-anchor="middle" font-size="20" font-weight="bold" fill="#9ca3af">23</text>
+<text x="418" y="558" text-anchor="middle" font-size="12" fill="#6b7280">5</text>
+<rect x="456" y="494" width="56" height="46" rx="9" fill="#e5e7eb" stroke="#d1d5db" stroke-width="2"/>
+<text x="484" y="525" text-anchor="middle" font-size="20" font-weight="bold" fill="#9ca3af">38</text>
+<text x="484" y="558" text-anchor="middle" font-size="12" fill="#6b7280">6</text>
+<rect x="60" y="568" width="188" height="7" rx="3" fill="#2563eb" opacity="0.3"/>
+<text x="154" y="592" text-anchor="middle" font-size="14" fill="#2563eb">новый участок: right = mid − 1 = 2</text>
+<rect x="258" y="568" width="254" height="7" rx="3" fill="#6b7280" opacity="0.3"/>
+<text x="385" y="592" text-anchor="middle" font-size="14" fill="#6b7280">отброшено вместе с mid</text>
+<line x1="30" y1="620" x2="770" y2="620" stroke="#e5e7eb"/>
+<text x="40" y="650" text-anchor="start" font-size="17" fill="#2563eb" font-weight="bold">3. Что будет, если забыть ±1: цикл не заканчивается</text>
+<text x="60" y="684" text-anchor="start" font-size="15" fill="#dc2626" font-weight="bold">Неправильно: left = mid</text>
+<text x="60" y="704" text-anchor="start" font-size="13" fill="#6b7280">nums = [3, 9], target = 9</text>
+<rect x="60" y="714" width="56" height="46" rx="9" fill="#fde68a" stroke="#d97706" stroke-width="3"/>
+<text x="88" y="745" text-anchor="middle" font-size="20" font-weight="bold" fill="#1f2937">3</text>
+<text x="88" y="778" text-anchor="middle" font-size="12" fill="#6b7280">0</text>
+<rect x="126" y="714" width="56" height="46" rx="9" fill="#f9fafb" stroke="#d1d5db" stroke-width="2"/>
+<text x="154" y="745" text-anchor="middle" font-size="20" font-weight="bold" fill="#1f2937">9</text>
+<text x="154" y="778" text-anchor="middle" font-size="12" fill="#6b7280">1</text>
+<text x="60" y="800" text-anchor="start" font-size="13" fill="#1f2937">left=0, right=1, mid=0: 3 &lt; 9 → left = mid = 0</text>
+<text x="440" y="684" text-anchor="start" font-size="15" fill="#16a34a" font-weight="bold">Правильно: left = mid + 1</text>
+<text x="440" y="704" text-anchor="start" font-size="13" fill="#6b7280">nums = [3, 9], target = 9</text>
+<rect x="440" y="714" width="56" height="46" rx="9" fill="#e5e7eb" stroke="#d1d5db" stroke-width="2"/>
+<text x="468" y="745" text-anchor="middle" font-size="20" font-weight="bold" fill="#9ca3af">3</text>
+<text x="468" y="778" text-anchor="middle" font-size="12" fill="#6b7280">0</text>
+<rect x="506" y="714" width="56" height="46" rx="9" fill="#bbf7d0" stroke="#16a34a" stroke-width="3"/>
+<text x="534" y="745" text-anchor="middle" font-size="20" font-weight="bold" fill="#1f2937">9</text>
+<text x="534" y="778" text-anchor="middle" font-size="12" fill="#6b7280">1</text>
+<text x="440" y="800" text-anchor="start" font-size="13" fill="#1f2937">3 &lt; 9 → left = 1; mid = 1, 9 == 9 → найдено</text>
+<text x="60" y="822" text-anchor="start" font-size="13" fill="#dc2626">после шага снова left=0, right=1</text>
+<text x="60" y="842" text-anchor="start" font-size="13" fill="#dc2626" font-weight="bold">→ то же mid → то же действие → вечный цикл</text>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTo4YzE3MjNkMy1iMDgzLTRlMjEtOTc5ZC02Y2E3ZDk1MDk4MGUAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaNE34LoNtvU2lyC7N8iMFBIAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDpmYzZiMjYzOC1lMThkLTQ5NWUtOTQzNS0zZjI0NGU5OGJjNTBscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNoX2t7Ti5miZru2NRaYMf7wQAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggNdZR6N/3PeSh+xcjKuv/HIAhQmSBkQj1B/am4fDy0jikZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaGHylACECX5kF12oLhNtGlgAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIPBTY1gGYLxZVWODNCbLW/TUTVwh3w0PJWRjteayIG2zZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GTItZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjhjMTcyM2QzLWIwODMtNGUyMS05NzlkLTZjYTdkOTUwOTgwZS9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOmE2ZTZjNGJhLTZjNGItNGI4Ni1iMzFkLWZhZTk4YjNlMDJhNXJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCA11lHo3/c95KH7FyMq6/8cgCFCZIGRCPUH9qbh8PLSOKJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggP9yPBiYuMu8yxdNBD80YrAHqHMlesYos4UfxqI00vb6iY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggx0m35LI1aT8Dr0fQmJxcdEJTTQBadOch+O4MvsvWLJF0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQEEJWKj/zgWsmEGM89Bvoz9qFC6NEyZBG5HqIOaJlIjZkjn1dieT904vwBGrC1c/J5Cahm2jNUHXhpvAbefpCmQ=</c2pa:manifest></metadata></svg>

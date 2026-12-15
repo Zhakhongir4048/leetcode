@@ -1,0 +1,148 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="470" viewBox="0 0 800 470" font-family="Arial, sans-serif" xmlns:c2pa="http://c2pa.org/manifest">
+<rect width="800" height="470" rx="16" fill="#ffffff" stroke="#d1d5db"/>
+<text x="400" y="40" text-anchor="middle" font-size="22" font-weight="bold" fill="#1f2937">Binary Search: nums = [-1, 0, 3, 5, 9, 12], target = 9</text>
+<text x="40" y="168" font-size="16" fill="#6b7280">nums</text>
+<text x="40" y="218" font-size="14" fill="#6b7280">индекс</text>
+<g opacity="1"><animate attributeName="opacity" values="1;0" keyTimes="0;0.2000" calcMode="discrete" dur="20s" repeatCount="indefinite"/>
+<rect x="150" y="120" width="80" height="70" rx="10" fill="#f9fafb" stroke="#d1d5db" stroke-width="2"/>
+<text x="190" y="164" text-anchor="middle" font-size="26" font-weight="bold" fill="#1f2937">-1</text>
+<text x="190" y="214" text-anchor="middle" font-size="16" fill="#6b7280">0</text>
+<rect x="250" y="120" width="80" height="70" rx="10" fill="#f9fafb" stroke="#d1d5db" stroke-width="2"/>
+<text x="290" y="164" text-anchor="middle" font-size="26" font-weight="bold" fill="#1f2937">0</text>
+<text x="290" y="214" text-anchor="middle" font-size="16" fill="#6b7280">1</text>
+<rect x="350" y="120" width="80" height="70" rx="10" fill="#f9fafb" stroke="#d1d5db" stroke-width="2"/>
+<text x="390" y="164" text-anchor="middle" font-size="26" font-weight="bold" fill="#1f2937">3</text>
+<text x="390" y="214" text-anchor="middle" font-size="16" fill="#6b7280">2</text>
+<rect x="450" y="120" width="80" height="70" rx="10" fill="#f9fafb" stroke="#d1d5db" stroke-width="2"/>
+<text x="490" y="164" text-anchor="middle" font-size="26" font-weight="bold" fill="#1f2937">5</text>
+<text x="490" y="214" text-anchor="middle" font-size="16" fill="#6b7280">3</text>
+<rect x="550" y="120" width="80" height="70" rx="10" fill="#f9fafb" stroke="#d1d5db" stroke-width="2"/>
+<text x="590" y="164" text-anchor="middle" font-size="26" font-weight="bold" fill="#1f2937">9</text>
+<text x="590" y="214" text-anchor="middle" font-size="16" fill="#6b7280">4</text>
+<rect x="650" y="120" width="80" height="70" rx="10" fill="#f9fafb" stroke="#d1d5db" stroke-width="2"/>
+<text x="690" y="164" text-anchor="middle" font-size="26" font-weight="bold" fill="#1f2937">12</text>
+<text x="690" y="214" text-anchor="middle" font-size="16" fill="#6b7280">5</text>
+<path d="M190 222 L183 236 L197 236 Z" fill="#2563eb"/>
+<text x="190" y="256" text-anchor="middle" font-size="16" font-weight="bold" fill="#2563eb">left = 0</text>
+<path d="M690 222 L683 236 L697 236 Z" fill="#7c3aed"/>
+<text x="690" y="256" text-anchor="middle" font-size="16" font-weight="bold" fill="#7c3aed">right = 5</text>
+<rect x="150" y="318" width="580" height="10" rx="5" fill="#2563eb" opacity="0.25"/>
+<text x="440" y="348" text-anchor="middle" font-size="14" fill="#2563eb">участок, где ещё может быть target</text>
+<text x="400" y="294" text-anchor="middle" font-size="18" fill="#1f2937">Старт: участок = весь массив, ищем target = 9</text>
+<rect x="40" y="398" width="720" height="44" rx="10" fill="#2563eb" opacity="0.1"/>
+<text x="400" y="427" text-anchor="middle" font-size="19" font-weight="bold" fill="#2563eb">target = 9, массив отсортирован</text>
+<text x="770" y="462" text-anchor="end" font-size="11" fill="#6b7280">шаг 0 / 4</text>
+</g>
+<g opacity="0"><animate attributeName="opacity" values="0;1;0" keyTimes="0;0.2000;0.4000" calcMode="discrete" dur="20s" repeatCount="indefinite"/>
+<rect x="150" y="120" width="80" height="70" rx="10" fill="#f9fafb" stroke="#d1d5db" stroke-width="2"/>
+<text x="190" y="164" text-anchor="middle" font-size="26" font-weight="bold" fill="#1f2937">-1</text>
+<text x="190" y="214" text-anchor="middle" font-size="16" fill="#6b7280">0</text>
+<rect x="250" y="120" width="80" height="70" rx="10" fill="#f9fafb" stroke="#d1d5db" stroke-width="2"/>
+<text x="290" y="164" text-anchor="middle" font-size="26" font-weight="bold" fill="#1f2937">0</text>
+<text x="290" y="214" text-anchor="middle" font-size="16" fill="#6b7280">1</text>
+<rect x="350" y="120" width="80" height="70" rx="10" fill="#fde68a" stroke="#d97706" stroke-width="3"/>
+<text x="390" y="164" text-anchor="middle" font-size="26" font-weight="bold" fill="#1f2937">3</text>
+<text x="390" y="214" text-anchor="middle" font-size="16" fill="#6b7280">2</text>
+<rect x="450" y="120" width="80" height="70" rx="10" fill="#f9fafb" stroke="#d1d5db" stroke-width="2"/>
+<text x="490" y="164" text-anchor="middle" font-size="26" font-weight="bold" fill="#1f2937">5</text>
+<text x="490" y="214" text-anchor="middle" font-size="16" fill="#6b7280">3</text>
+<rect x="550" y="120" width="80" height="70" rx="10" fill="#f9fafb" stroke="#d1d5db" stroke-width="2"/>
+<text x="590" y="164" text-anchor="middle" font-size="26" font-weight="bold" fill="#1f2937">9</text>
+<text x="590" y="214" text-anchor="middle" font-size="16" fill="#6b7280">4</text>
+<rect x="650" y="120" width="80" height="70" rx="10" fill="#f9fafb" stroke="#d1d5db" stroke-width="2"/>
+<text x="690" y="164" text-anchor="middle" font-size="26" font-weight="bold" fill="#1f2937">12</text>
+<text x="690" y="214" text-anchor="middle" font-size="16" fill="#6b7280">5</text>
+<text x="390" y="92" text-anchor="middle" font-size="18" font-weight="bold" fill="#d97706">mid</text>
+<path d="M390 98 L390 114 M384 108 L390 116 L396 108" stroke="#d97706" stroke-width="3" fill="none"/>
+<path d="M190 222 L183 236 L197 236 Z" fill="#2563eb"/>
+<text x="190" y="256" text-anchor="middle" font-size="16" font-weight="bold" fill="#2563eb">left = 0</text>
+<path d="M690 222 L683 236 L697 236 Z" fill="#7c3aed"/>
+<text x="690" y="256" text-anchor="middle" font-size="16" font-weight="bold" fill="#7c3aed">right = 5</text>
+<rect x="150" y="318" width="580" height="10" rx="5" fill="#2563eb" opacity="0.25"/>
+<text x="440" y="348" text-anchor="middle" font-size="14" fill="#2563eb">участок, где ещё может быть target</text>
+<text x="400" y="294" text-anchor="middle" font-size="18" fill="#1f2937">mid = 0 + (5 − 0) / 2 = 2, смотрим nums[2] = 3</text>
+<rect x="40" y="398" width="720" height="44" rx="10" fill="#c2410c" opacity="0.1"/>
+<text x="400" y="427" text-anchor="middle" font-size="19" font-weight="bold" fill="#c2410c">3 &lt; 9: target правее → left = mid + 1 = 3</text>
+<text x="770" y="462" text-anchor="end" font-size="11" fill="#6b7280">шаг 1 / 4</text>
+</g>
+<g opacity="0"><animate attributeName="opacity" values="0;1;0" keyTimes="0;0.4000;0.6000" calcMode="discrete" dur="20s" repeatCount="indefinite"/>
+<rect x="150" y="120" width="80" height="70" rx="10" fill="#e5e7eb" stroke="#d1d5db" stroke-width="2"/>
+<text x="190" y="164" text-anchor="middle" font-size="26" font-weight="bold" fill="#9ca3af">-1</text>
+<text x="190" y="214" text-anchor="middle" font-size="16" fill="#6b7280">0</text>
+<rect x="250" y="120" width="80" height="70" rx="10" fill="#e5e7eb" stroke="#d1d5db" stroke-width="2"/>
+<text x="290" y="164" text-anchor="middle" font-size="26" font-weight="bold" fill="#9ca3af">0</text>
+<text x="290" y="214" text-anchor="middle" font-size="16" fill="#6b7280">1</text>
+<rect x="350" y="120" width="80" height="70" rx="10" fill="#e5e7eb" stroke="#d1d5db" stroke-width="2"/>
+<text x="390" y="164" text-anchor="middle" font-size="26" font-weight="bold" fill="#9ca3af">3</text>
+<text x="390" y="214" text-anchor="middle" font-size="16" fill="#6b7280">2</text>
+<rect x="450" y="120" width="80" height="70" rx="10" fill="#f9fafb" stroke="#d1d5db" stroke-width="2"/>
+<text x="490" y="164" text-anchor="middle" font-size="26" font-weight="bold" fill="#1f2937">5</text>
+<text x="490" y="214" text-anchor="middle" font-size="16" fill="#6b7280">3</text>
+<rect x="550" y="120" width="80" height="70" rx="10" fill="#f9fafb" stroke="#d1d5db" stroke-width="2"/>
+<text x="590" y="164" text-anchor="middle" font-size="26" font-weight="bold" fill="#1f2937">9</text>
+<text x="590" y="214" text-anchor="middle" font-size="16" fill="#6b7280">4</text>
+<rect x="650" y="120" width="80" height="70" rx="10" fill="#f9fafb" stroke="#d1d5db" stroke-width="2"/>
+<text x="690" y="164" text-anchor="middle" font-size="26" font-weight="bold" fill="#1f2937">12</text>
+<text x="690" y="214" text-anchor="middle" font-size="16" fill="#6b7280">5</text>
+<path d="M490 222 L483 236 L497 236 Z" fill="#2563eb"/>
+<text x="490" y="256" text-anchor="middle" font-size="16" font-weight="bold" fill="#2563eb">left = 3</text>
+<path d="M690 222 L683 236 L697 236 Z" fill="#7c3aed"/>
+<text x="690" y="256" text-anchor="middle" font-size="16" font-weight="bold" fill="#7c3aed">right = 5</text>
+<rect x="450" y="318" width="280" height="10" rx="5" fill="#2563eb" opacity="0.25"/>
+<text x="590" y="348" text-anchor="middle" font-size="14" fill="#2563eb">участок, где ещё может быть target</text>
+<text x="400" y="294" text-anchor="middle" font-size="18" fill="#1f2937">Левая половина отброшена. Участок сузился: [3, 5]</text>
+<rect x="40" y="398" width="720" height="44" rx="10" fill="#2563eb" opacity="0.1"/>
+<text x="400" y="427" text-anchor="middle" font-size="19" font-weight="bold" fill="#2563eb">left = 3, right = 5</text>
+<text x="770" y="462" text-anchor="end" font-size="11" fill="#6b7280">шаг 2 / 4</text>
+</g>
+<g opacity="0"><animate attributeName="opacity" values="0;1;0" keyTimes="0;0.6000;0.8000" calcMode="discrete" dur="20s" repeatCount="indefinite"/>
+<rect x="150" y="120" width="80" height="70" rx="10" fill="#e5e7eb" stroke="#d1d5db" stroke-width="2"/>
+<text x="190" y="164" text-anchor="middle" font-size="26" font-weight="bold" fill="#9ca3af">-1</text>
+<text x="190" y="214" text-anchor="middle" font-size="16" fill="#6b7280">0</text>
+<rect x="250" y="120" width="80" height="70" rx="10" fill="#e5e7eb" stroke="#d1d5db" stroke-width="2"/>
+<text x="290" y="164" text-anchor="middle" font-size="26" font-weight="bold" fill="#9ca3af">0</text>
+<text x="290" y="214" text-anchor="middle" font-size="16" fill="#6b7280">1</text>
+<rect x="350" y="120" width="80" height="70" rx="10" fill="#e5e7eb" stroke="#d1d5db" stroke-width="2"/>
+<text x="390" y="164" text-anchor="middle" font-size="26" font-weight="bold" fill="#9ca3af">3</text>
+<text x="390" y="214" text-anchor="middle" font-size="16" fill="#6b7280">2</text>
+<rect x="450" y="120" width="80" height="70" rx="10" fill="#e5e7eb" stroke="#d1d5db" stroke-width="2"/>
+<text x="490" y="164" text-anchor="middle" font-size="26" font-weight="bold" fill="#9ca3af">5</text>
+<text x="490" y="214" text-anchor="middle" font-size="16" fill="#6b7280">3</text>
+<rect x="550" y="120" width="80" height="70" rx="10" fill="#bbf7d0" stroke="#16a34a" stroke-width="3"/>
+<text x="590" y="164" text-anchor="middle" font-size="26" font-weight="bold" fill="#1f2937">9</text>
+<text x="590" y="214" text-anchor="middle" font-size="16" fill="#6b7280">4</text>
+<rect x="650" y="120" width="80" height="70" rx="10" fill="#e5e7eb" stroke="#d1d5db" stroke-width="2"/>
+<text x="690" y="164" text-anchor="middle" font-size="26" font-weight="bold" fill="#9ca3af">12</text>
+<text x="690" y="214" text-anchor="middle" font-size="16" fill="#6b7280">5</text>
+<text x="590" y="92" text-anchor="middle" font-size="18" font-weight="bold" fill="#d97706">mid</text>
+<path d="M590 98 L590 114 M584 108 L590 116 L596 108" stroke="#d97706" stroke-width="3" fill="none"/>
+<text x="400" y="294" text-anchor="middle" font-size="18" fill="#1f2937">mid = 3 + (5 − 3) / 2 = 4, смотрим nums[4] = 9</text>
+<rect x="40" y="398" width="720" height="44" rx="10" fill="#16a34a" opacity="0.1"/>
+<text x="400" y="427" text-anchor="middle" font-size="19" font-weight="bold" fill="#16a34a">9 == 9: нашли → return 4</text>
+<text x="770" y="462" text-anchor="end" font-size="11" fill="#6b7280">шаг 3 / 4</text>
+</g>
+<g opacity="0"><animate attributeName="opacity" values="0;1" keyTimes="0;0.8000" calcMode="discrete" dur="20s" repeatCount="indefinite"/>
+<rect x="150" y="120" width="80" height="70" rx="10" fill="#e5e7eb" stroke="#d1d5db" stroke-width="2"/>
+<text x="190" y="164" text-anchor="middle" font-size="26" font-weight="bold" fill="#9ca3af">-1</text>
+<text x="190" y="214" text-anchor="middle" font-size="16" fill="#6b7280">0</text>
+<rect x="250" y="120" width="80" height="70" rx="10" fill="#e5e7eb" stroke="#d1d5db" stroke-width="2"/>
+<text x="290" y="164" text-anchor="middle" font-size="26" font-weight="bold" fill="#9ca3af">0</text>
+<text x="290" y="214" text-anchor="middle" font-size="16" fill="#6b7280">1</text>
+<rect x="350" y="120" width="80" height="70" rx="10" fill="#e5e7eb" stroke="#d1d5db" stroke-width="2"/>
+<text x="390" y="164" text-anchor="middle" font-size="26" font-weight="bold" fill="#9ca3af">3</text>
+<text x="390" y="214" text-anchor="middle" font-size="16" fill="#6b7280">2</text>
+<rect x="450" y="120" width="80" height="70" rx="10" fill="#e5e7eb" stroke="#d1d5db" stroke-width="2"/>
+<text x="490" y="164" text-anchor="middle" font-size="26" font-weight="bold" fill="#9ca3af">5</text>
+<text x="490" y="214" text-anchor="middle" font-size="16" fill="#6b7280">3</text>
+<rect x="550" y="120" width="80" height="70" rx="10" fill="#bbf7d0" stroke="#16a34a" stroke-width="3"/>
+<text x="590" y="164" text-anchor="middle" font-size="26" font-weight="bold" fill="#1f2937">9</text>
+<text x="590" y="214" text-anchor="middle" font-size="16" fill="#6b7280">4</text>
+<rect x="650" y="120" width="80" height="70" rx="10" fill="#e5e7eb" stroke="#d1d5db" stroke-width="2"/>
+<text x="690" y="164" text-anchor="middle" font-size="26" font-weight="bold" fill="#9ca3af">12</text>
+<text x="690" y="214" text-anchor="middle" font-size="16" fill="#6b7280">5</text>
+<text x="400" y="294" text-anchor="middle" font-size="18" fill="#1f2937">Ответ: индекс 4</text>
+<rect x="40" y="398" width="720" height="44" rx="10" fill="#16a34a" opacity="0.1"/>
+<text x="400" y="427" text-anchor="middle" font-size="19" font-weight="bold" fill="#16a34a">return 4</text>
+<text x="770" y="462" text-anchor="end" font-size="11" fill="#6b7280">шаг 4 / 4</text>
+</g>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTo4MGExNDNiMS00ZTdjLTQwN2QtOTVjMC00YWVmMDU2MTE5N2EAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaETRIfl/ZI7kO3ewz461i/wAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDoyYzk0YWUwZC1hNmFmLTQ0MGQtOGZjYy04NzgwYWE1YTk0YmZscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNoqYudT4e72AdQEv9UmkTYMgAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggMASN6DUJNWBnDcJPzdGZnX+mOxhBJ0obT4tlxZw7lN2kZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaPwskdpZnpMGtOwW9hL78/EAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIIimq8FFZ5oKLARcbdezUAdyxXyzJbDw4CHb9Cx2VVtCZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GTdwZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjgwYTE0M2IxLTRlN2MtNDA3ZC05NWMwLTRhZWYwNTYxMTk3YS9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOmY3ZjFmZWM5LTI1MDQtNGZlMy1iOTE1LWEyNTg3ODVkZmZlZXJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCAwBI3oNQk1YGcNwk/N0Zmdf6Y7GEEnShtPi2XFnDuU3aJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggaYZ9OD3NFtvc6qF8lWNcsxI7Es1RNrq/9YZHumyjgmmiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggR3BR3guDNjSp43/IyNqXHnc7ogJzIyaao+Nnv2cBJxF0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQHCow6bG6pPdUx4iyPHqXJ+26H6tQo7oVOvHy/kVrcyJvTDxVA7B5LEZa9mT7uvFkfPj2BN64WFsiPqvUYMG8f0=</c2pa:manifest></metadata></svg>
