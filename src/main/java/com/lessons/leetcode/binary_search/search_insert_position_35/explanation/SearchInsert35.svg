@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="440" viewBox="0 0 800 440" font-family="Arial, sans-serif" xmlns:c2pa="http://c2pa.org/manifest">
+<rect width="800" height="440" rx="16" fill="#ffffff" stroke="#d1d5db"/>
+<text x="400" y="40" text-anchor="middle" font-size="21" fill="#1f2937" font-weight="bold">Search Insert Position: nums = [1, 3, 5, 6], target = 2</text>
+<g opacity="1"><animate attributeName="opacity" values="1;0" keyTimes="0;0.2000" calcMode="discrete" dur="20s" repeatCount="indefinite"/>
+<rect x="210" y="110" width="80" height="64" rx="10" fill="#f9fafb" stroke="#d1d5db" stroke-width="2"/>
+<text x="250" y="151" text-anchor="middle" font-size="26" font-weight="bold" fill="#1f2937">1</text>
+<text x="250" y="194" text-anchor="middle" font-size="14" fill="#6b7280">0</text>
+<rect x="310" y="110" width="80" height="64" rx="10" fill="#f9fafb" stroke="#d1d5db" stroke-width="2"/>
+<text x="350" y="151" text-anchor="middle" font-size="26" font-weight="bold" fill="#1f2937">3</text>
+<text x="350" y="194" text-anchor="middle" font-size="14" fill="#6b7280">1</text>
+<rect x="410" y="110" width="80" height="64" rx="10" fill="#f9fafb" stroke="#d1d5db" stroke-width="2"/>
+<text x="450" y="151" text-anchor="middle" font-size="26" font-weight="bold" fill="#1f2937">5</text>
+<text x="450" y="194" text-anchor="middle" font-size="14" fill="#6b7280">2</text>
+<rect x="510" y="110" width="80" height="64" rx="10" fill="#f9fafb" stroke="#d1d5db" stroke-width="2"/>
+<text x="550" y="151" text-anchor="middle" font-size="26" font-weight="bold" fill="#1f2937">6</text>
+<text x="550" y="194" text-anchor="middle" font-size="14" fill="#6b7280">3</text>
+<path d="M250 214 L243 228 L257 228 Z" fill="#2563eb"/>
+<text x="250" y="248" text-anchor="middle" font-size="16" fill="#2563eb" font-weight="bold">left = 0</text>
+<path d="M550 214 L543 228 L557 228 Z" fill="#7c3aed"/>
+<text x="550" y="248" text-anchor="middle" font-size="16" fill="#7c3aed" font-weight="bold">right = 3</text>
+<text x="400" y="312" text-anchor="middle" font-size="17" fill="#1f2937">Ищем место для target = 2 в отсортированном [1, 3, 5, 6]</text>
+<rect x="40" y="340" width="720" height="48" rx="10" fill="#2563eb" opacity="0.1"/>
+<text x="400" y="371" text-anchor="middle" font-size="18" fill="#2563eb" font-weight="bold">target = 2: такого числа нет, нужен индекс для вставки</text>
+<text x="770" y="420" text-anchor="end" font-size="11" fill="#6b7280">шаг 0 / 4</text>
+</g>
+<g opacity="0"><animate attributeName="opacity" values="0;1;0" keyTimes="0;0.2000;0.4000" calcMode="discrete" dur="20s" repeatCount="indefinite"/>
+<rect x="210" y="110" width="80" height="64" rx="10" fill="#f9fafb" stroke="#d1d5db" stroke-width="2"/>
+<text x="250" y="151" text-anchor="middle" font-size="26" font-weight="bold" fill="#1f2937">1</text>
+<text x="250" y="194" text-anchor="middle" font-size="14" fill="#6b7280">0</text>
+<rect x="310" y="110" width="80" height="64" rx="10" fill="#fde68a" stroke="#d97706" stroke-width="3"/>
+<text x="350" y="151" text-anchor="middle" font-size="26" font-weight="bold" fill="#1f2937">3</text>
+<text x="350" y="194" text-anchor="middle" font-size="14" fill="#6b7280">1</text>
+<rect x="410" y="110" width="80" height="64" rx="10" fill="#f9fafb" stroke="#d1d5db" stroke-width="2"/>
+<text x="450" y="151" text-anchor="middle" font-size="26" font-weight="bold" fill="#1f2937">5</text>
+<text x="450" y="194" text-anchor="middle" font-size="14" fill="#6b7280">2</text>
+<rect x="510" y="110" width="80" height="64" rx="10" fill="#f9fafb" stroke="#d1d5db" stroke-width="2"/>
+<text x="550" y="151" text-anchor="middle" font-size="26" font-weight="bold" fill="#1f2937">6</text>
+<text x="550" y="194" text-anchor="middle" font-size="14" fill="#6b7280">3</text>
+<text x="350" y="92" text-anchor="middle" font-size="18" fill="#d97706" font-weight="bold">mid</text>
+<path d="M350 96 L350 108 M344 102 L350 110 L356 102" stroke="#d97706" stroke-width="3" fill="none"/>
+<path d="M250 214 L243 228 L257 228 Z" fill="#2563eb"/>
+<text x="250" y="248" text-anchor="middle" font-size="16" fill="#2563eb" font-weight="bold">left = 0</text>
+<path d="M550 214 L543 228 L557 228 Z" fill="#7c3aed"/>
+<text x="550" y="248" text-anchor="middle" font-size="16" fill="#7c3aed" font-weight="bold">right = 3</text>
+<text x="400" y="312" text-anchor="middle" font-size="17" fill="#1f2937">mid = 0 + (3 − 0) / 2 = 1, nums[1] = 3</text>
+<rect x="40" y="340" width="720" height="48" rx="10" fill="#c2410c" opacity="0.1"/>
+<text x="400" y="371" text-anchor="middle" font-size="18" fill="#c2410c" font-weight="bold">3 &gt; 2: mid слишком велик → right = mid − 1 = 0</text>
+<text x="770" y="420" text-anchor="end" font-size="11" fill="#6b7280">шаг 1 / 4</text>
+</g>
+<g opacity="0"><animate attributeName="opacity" values="0;1;0" keyTimes="0;0.4000;0.6000" calcMode="discrete" dur="20s" repeatCount="indefinite"/>
+<rect x="210" y="110" width="80" height="64" rx="10" fill="#fde68a" stroke="#d97706" stroke-width="3"/>
+<text x="250" y="151" text-anchor="middle" font-size="26" font-weight="bold" fill="#1f2937">1</text>
+<text x="250" y="194" text-anchor="middle" font-size="14" fill="#6b7280">0</text>
+<rect x="310" y="110" width="80" height="64" rx="10" fill="#e5e7eb" stroke="#d1d5db" stroke-width="2"/>
+<text x="350" y="151" text-anchor="middle" font-size="26" font-weight="bold" fill="#9ca3af">3</text>
+<text x="350" y="194" text-anchor="middle" font-size="14" fill="#6b7280">1</text>
+<rect x="410" y="110" width="80" height="64" rx="10" fill="#e5e7eb" stroke="#d1d5db" stroke-width="2"/>
+<text x="450" y="151" text-anchor="middle" font-size="26" font-weight="bold" fill="#9ca3af">5</text>
+<text x="450" y="194" text-anchor="middle" font-size="14" fill="#6b7280">2</text>
+<rect x="510" y="110" width="80" height="64" rx="10" fill="#e5e7eb" stroke="#d1d5db" stroke-width="2"/>
+<text x="550" y="151" text-anchor="middle" font-size="26" font-weight="bold" fill="#9ca3af">6</text>
+<text x="550" y="194" text-anchor="middle" font-size="14" fill="#6b7280">3</text>
+<text x="250" y="92" text-anchor="middle" font-size="18" fill="#d97706" font-weight="bold">mid</text>
+<path d="M250 96 L250 108 M244 102 L250 110 L256 102" stroke="#d97706" stroke-width="3" fill="none"/>
+<path d="M250 214 L243 228 L257 228 Z" fill="#2563eb"/>
+<text x="250" y="248" text-anchor="middle" font-size="16" fill="#2563eb" font-weight="bold">left = right = 0</text>
+<text x="400" y="312" text-anchor="middle" font-size="17" fill="#1f2937">Участок сузился до одного элемента: mid = 0, nums[0] = 1</text>
+<rect x="40" y="340" width="720" height="48" rx="10" fill="#c2410c" opacity="0.1"/>
+<text x="400" y="371" text-anchor="middle" font-size="18" fill="#c2410c" font-weight="bold">1 &lt; 2: mid слишком мал → left = mid + 1 = 1</text>
+<text x="770" y="420" text-anchor="end" font-size="11" fill="#6b7280">шаг 2 / 4</text>
+</g>
+<g opacity="0"><animate attributeName="opacity" values="0;1;0" keyTimes="0;0.6000;0.8000" calcMode="discrete" dur="20s" repeatCount="indefinite"/>
+<rect x="210" y="110" width="80" height="64" rx="10" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="250" y="151" text-anchor="middle" font-size="26" font-weight="bold" fill="#1f2937">1</text>
+<text x="250" y="194" text-anchor="middle" font-size="14" fill="#6b7280">0</text>
+<rect x="310" y="110" width="80" height="64" rx="10" fill="#fee2e2" stroke="#dc2626" stroke-width="2"/>
+<text x="350" y="151" text-anchor="middle" font-size="26" font-weight="bold" fill="#1f2937">3</text>
+<text x="350" y="194" text-anchor="middle" font-size="14" fill="#6b7280">1</text>
+<rect x="410" y="110" width="80" height="64" rx="10" fill="#fee2e2" stroke="#dc2626" stroke-width="2"/>
+<text x="450" y="151" text-anchor="middle" font-size="26" font-weight="bold" fill="#1f2937">5</text>
+<text x="450" y="194" text-anchor="middle" font-size="14" fill="#6b7280">2</text>
+<rect x="510" y="110" width="80" height="64" rx="10" fill="#fee2e2" stroke="#dc2626" stroke-width="2"/>
+<text x="550" y="151" text-anchor="middle" font-size="26" font-weight="bold" fill="#1f2937">6</text>
+<text x="550" y="194" text-anchor="middle" font-size="14" fill="#6b7280">3</text>
+<path d="M350 214 L343 228 L357 228 Z" fill="#2563eb"/>
+<text x="350" y="248" text-anchor="middle" font-size="16" fill="#2563eb" font-weight="bold">left = 1</text>
+<path d="M250 214 L243 228 L257 228 Z" fill="#7c3aed"/>
+<text x="250" y="248" text-anchor="middle" font-size="16" fill="#7c3aed" font-weight="bold">right = 0</text>
+<line x1="300" y1="78" x2="300" y2="196" stroke="#16a34a" stroke-width="4" stroke-dasharray="7 5"/>
+<text x="300" y="66" text-anchor="middle" font-size="15" fill="#16a34a" font-weight="bold">сюда вставить 2</text>
+<text x="400" y="312" text-anchor="middle" font-size="17" fill="#1f2937">left &gt; right: цикл закончился. Слева от left все числа меньше 2, начиная с left все больше</text>
+<rect x="40" y="340" width="720" height="48" rx="10" fill="#16a34a" opacity="0.1"/>
+<text x="400" y="371" text-anchor="middle" font-size="18" fill="#16a34a" font-weight="bold">return left = 1: на индекс 1 вставляем 2</text>
+<text x="770" y="420" text-anchor="end" font-size="11" fill="#6b7280">шаг 3 / 4</text>
+</g>
+<g opacity="0"><animate attributeName="opacity" values="0;1" keyTimes="0;0.8000" calcMode="discrete" dur="20s" repeatCount="indefinite"/>
+<rect x="160" y="110" width="80" height="64" rx="10" fill="#f9fafb" stroke="#d1d5db" stroke-width="2"/>
+<text x="200" y="151" text-anchor="middle" font-size="26" font-weight="bold" fill="#1f2937">1</text>
+<text x="200" y="194" text-anchor="middle" font-size="14" fill="#6b7280">0</text>
+<rect x="260" y="110" width="80" height="64" rx="10" fill="#bbf7d0" stroke="#16a34a" stroke-width="3"/>
+<text x="300" y="151" text-anchor="middle" font-size="26" font-weight="bold" fill="#1f2937">2</text>
+<text x="300" y="194" text-anchor="middle" font-size="14" fill="#6b7280">1</text>
+<rect x="360" y="110" width="80" height="64" rx="10" fill="#f9fafb" stroke="#d1d5db" stroke-width="2"/>
+<text x="400" y="151" text-anchor="middle" font-size="26" font-weight="bold" fill="#1f2937">3</text>
+<text x="400" y="194" text-anchor="middle" font-size="14" fill="#6b7280">2</text>
+<rect x="460" y="110" width="80" height="64" rx="10" fill="#f9fafb" stroke="#d1d5db" stroke-width="2"/>
+<text x="500" y="151" text-anchor="middle" font-size="26" font-weight="bold" fill="#1f2937">5</text>
+<text x="500" y="194" text-anchor="middle" font-size="14" fill="#6b7280">3</text>
+<rect x="560" y="110" width="80" height="64" rx="10" fill="#f9fafb" stroke="#d1d5db" stroke-width="2"/>
+<text x="600" y="151" text-anchor="middle" font-size="26" font-weight="bold" fill="#1f2937">6</text>
+<text x="600" y="194" text-anchor="middle" font-size="14" fill="#6b7280">4</text>
+<text x="400" y="312" text-anchor="middle" font-size="17" fill="#1f2937">Результат вставки: массив остаётся отсортированным</text>
+<rect x="40" y="340" width="720" height="48" rx="10" fill="#16a34a" opacity="0.1"/>
+<text x="400" y="371" text-anchor="middle" font-size="18" fill="#16a34a" font-weight="bold">[1, 2, 3, 5, 6]</text>
+<text x="770" y="420" text-anchor="end" font-size="11" fill="#6b7280">шаг 4 / 4</text>
+</g>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTo1NWVjZTZjZS0zNWU1LTQwZDQtYTBjYy1jNGMyYjQ1ZTVmODgAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaNMf/mtbYvBsmPZoF4f5ueQAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDoxODFkNTZmYy1iMDQzLTQ5ZTQtYmUzMy0xYTA2MWRmOTYyMWFscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNooBF/GEHbZAHhFJ5OYdjVyAAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggM/MjwpY0F7V4uif5itr8q6cuLHiu19Yhj84k6ZAL3fakZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaOQO0fVxgOey43em1quHEEUAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIIcy6cboz1bF369HkNaTrFt3FCZWQsOEMbAQ/qKYp7ZYZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GSzZZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjU1ZWNlNmNlLTM1ZTUtNDBkNC1hMGNjLWM0YzJiNDVlNWY4OC9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjdkMzk5YjFhLTJmY2YtNGVkZS04MjBlLWZmZTkxMWQ5NGU3MXJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCAz8yPCljQXtXi6J/mK2vyrpy4seK7X1iGPziTpkAvd9qJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggQt+VMc2Uww2/rX3YWE5hBSQzpdMPGeqNeQjyOe1vAG2iY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggfYvdPI42DvzqpFmhjCiglno+MxWySRhsbU2zGHEa7RJ0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQANE5wxHBzquEHUrRdp+gO7A+KXmyqgxaki+K3qhJf9bGHKcafELLFJV87kydPt1QOLWWN9qxFdH9WsbAH4i3EI=</c2pa:manifest></metadata></svg>
