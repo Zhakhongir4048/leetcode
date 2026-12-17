@@ -1,0 +1,185 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="440" viewBox="0 0 800 440" font-family="Arial, sans-serif" xmlns:c2pa="http://c2pa.org/manifest">
+<rect width="800" height="440" rx="16" fill="#ffffff" stroke="#d1d5db"/>
+<text x="400" y="40" text-anchor="middle" font-size="21" fill="#1f2937" font-weight="bold">First Bad Version: n = 8, первая плохая = 6</text>
+<g opacity="1"><animate attributeName="opacity" values="1;0" keyTimes="0;0.2000" calcMode="discrete" dur="20s" repeatCount="indefinite"/>
+<rect x="60" y="112" width="70" height="60" rx="10" fill="#f9fafb" stroke="#d1d5db" stroke-width="2"/>
+<text x="95" y="151" text-anchor="middle" font-size="26" fill="#1f2937" font-weight="bold">1</text>
+<text x="95" y="192" text-anchor="middle" font-size="11" fill="#9ca3af">версия</text>
+<rect x="145" y="112" width="70" height="60" rx="10" fill="#f9fafb" stroke="#d1d5db" stroke-width="2"/>
+<text x="180" y="151" text-anchor="middle" font-size="26" fill="#1f2937" font-weight="bold">2</text>
+<text x="180" y="192" text-anchor="middle" font-size="11" fill="#9ca3af">версия</text>
+<rect x="230" y="112" width="70" height="60" rx="10" fill="#f9fafb" stroke="#d1d5db" stroke-width="2"/>
+<text x="265" y="151" text-anchor="middle" font-size="26" fill="#1f2937" font-weight="bold">3</text>
+<text x="265" y="192" text-anchor="middle" font-size="11" fill="#9ca3af">версия</text>
+<rect x="315" y="112" width="70" height="60" rx="10" fill="#f9fafb" stroke="#d1d5db" stroke-width="2"/>
+<text x="350" y="151" text-anchor="middle" font-size="26" fill="#1f2937" font-weight="bold">4</text>
+<text x="350" y="192" text-anchor="middle" font-size="11" fill="#9ca3af">версия</text>
+<rect x="400" y="112" width="70" height="60" rx="10" fill="#f9fafb" stroke="#d1d5db" stroke-width="2"/>
+<text x="435" y="151" text-anchor="middle" font-size="26" fill="#1f2937" font-weight="bold">5</text>
+<text x="435" y="192" text-anchor="middle" font-size="11" fill="#9ca3af">версия</text>
+<rect x="485" y="112" width="70" height="60" rx="10" fill="#f9fafb" stroke="#d1d5db" stroke-width="2"/>
+<text x="520" y="151" text-anchor="middle" font-size="26" fill="#1f2937" font-weight="bold">6</text>
+<text x="520" y="192" text-anchor="middle" font-size="11" fill="#9ca3af">версия</text>
+<rect x="570" y="112" width="70" height="60" rx="10" fill="#f9fafb" stroke="#d1d5db" stroke-width="2"/>
+<text x="605" y="151" text-anchor="middle" font-size="26" fill="#1f2937" font-weight="bold">7</text>
+<text x="605" y="192" text-anchor="middle" font-size="11" fill="#9ca3af">версия</text>
+<rect x="655" y="112" width="70" height="60" rx="10" fill="#f9fafb" stroke="#d1d5db" stroke-width="2"/>
+<text x="690" y="151" text-anchor="middle" font-size="26" fill="#1f2937" font-weight="bold">8</text>
+<text x="690" y="192" text-anchor="middle" font-size="11" fill="#9ca3af">версия</text>
+<path d="M95 214 L88 228 L102 228 Z" fill="#2563eb"/>
+<text x="95" y="248" text-anchor="middle" font-size="16" fill="#2563eb" font-weight="bold">left = 1</text>
+<path d="M690 214 L683 228 L697 228 Z" fill="#7c3aed"/>
+<text x="690" y="248" text-anchor="middle" font-size="16" fill="#7c3aed" font-weight="bold">right = 8</text>
+<text x="400" y="312" text-anchor="middle" font-size="17" fill="#1f2937">Версии 1…8. С какой-то версии все плохие. Про любую можно спросить isBadVersion</text>
+<rect x="40" y="338" width="720" height="48" rx="10" fill="#2563eb" opacity="0.1"/>
+<text x="400" y="369" text-anchor="middle" font-size="18" fill="#2563eb" font-weight="bold">ищем первую плохую версию</text>
+<text x="40" y="416" text-anchor="start" font-size="12" fill="#6b7280">синяя = isBadVersion вернул false (хорошая), красная = true (плохая), серая = отброшена</text>
+<text x="770" y="416" text-anchor="end" font-size="11" fill="#6b7280">шаг 0 / 4</text>
+</g>
+<g opacity="0"><animate attributeName="opacity" values="0;1;0" keyTimes="0;0.2000;0.4000" calcMode="discrete" dur="20s" repeatCount="indefinite"/>
+<rect x="60" y="112" width="70" height="60" rx="10" fill="#f9fafb" stroke="#d1d5db" stroke-width="2"/>
+<text x="95" y="151" text-anchor="middle" font-size="26" fill="#1f2937" font-weight="bold">1</text>
+<text x="95" y="192" text-anchor="middle" font-size="11" fill="#9ca3af">версия</text>
+<rect x="145" y="112" width="70" height="60" rx="10" fill="#f9fafb" stroke="#d1d5db" stroke-width="2"/>
+<text x="180" y="151" text-anchor="middle" font-size="26" fill="#1f2937" font-weight="bold">2</text>
+<text x="180" y="192" text-anchor="middle" font-size="11" fill="#9ca3af">версия</text>
+<rect x="230" y="112" width="70" height="60" rx="10" fill="#f9fafb" stroke="#d1d5db" stroke-width="2"/>
+<text x="265" y="151" text-anchor="middle" font-size="26" fill="#1f2937" font-weight="bold">3</text>
+<text x="265" y="192" text-anchor="middle" font-size="11" fill="#9ca3af">версия</text>
+<rect x="315" y="112" width="70" height="60" rx="10" fill="#bfdbfe" stroke="#d97706" stroke-width="4"/>
+<text x="350" y="151" text-anchor="middle" font-size="26" fill="#1f2937" font-weight="bold">4</text>
+<text x="350" y="192" text-anchor="middle" font-size="11" fill="#9ca3af">версия</text>
+<rect x="400" y="112" width="70" height="60" rx="10" fill="#f9fafb" stroke="#d1d5db" stroke-width="2"/>
+<text x="435" y="151" text-anchor="middle" font-size="26" fill="#1f2937" font-weight="bold">5</text>
+<text x="435" y="192" text-anchor="middle" font-size="11" fill="#9ca3af">версия</text>
+<rect x="485" y="112" width="70" height="60" rx="10" fill="#f9fafb" stroke="#d1d5db" stroke-width="2"/>
+<text x="520" y="151" text-anchor="middle" font-size="26" fill="#1f2937" font-weight="bold">6</text>
+<text x="520" y="192" text-anchor="middle" font-size="11" fill="#9ca3af">версия</text>
+<rect x="570" y="112" width="70" height="60" rx="10" fill="#f9fafb" stroke="#d1d5db" stroke-width="2"/>
+<text x="605" y="151" text-anchor="middle" font-size="26" fill="#1f2937" font-weight="bold">7</text>
+<text x="605" y="192" text-anchor="middle" font-size="11" fill="#9ca3af">версия</text>
+<rect x="655" y="112" width="70" height="60" rx="10" fill="#f9fafb" stroke="#d1d5db" stroke-width="2"/>
+<text x="690" y="151" text-anchor="middle" font-size="26" fill="#1f2937" font-weight="bold">8</text>
+<text x="690" y="192" text-anchor="middle" font-size="11" fill="#9ca3af">версия</text>
+<text x="350" y="92" text-anchor="middle" font-size="18" fill="#d97706" font-weight="bold">mid</text>
+<path d="M350 96 L350 108 M344 102 L350 110 L356 102" stroke="#d97706" stroke-width="3" fill="none"/>
+<path d="M95 214 L88 228 L102 228 Z" fill="#2563eb"/>
+<text x="95" y="248" text-anchor="middle" font-size="16" fill="#2563eb" font-weight="bold">left = 1</text>
+<path d="M690 214 L683 228 L697 228 Z" fill="#7c3aed"/>
+<text x="690" y="248" text-anchor="middle" font-size="16" fill="#7c3aed" font-weight="bold">right = 8</text>
+<text x="400" y="312" text-anchor="middle" font-size="17" fill="#1f2937">mid = 1 + (8 − 1) / 2 = 4, isBadVersion(4) = false</text>
+<rect x="40" y="338" width="720" height="48" rx="10" fill="#c2410c" opacity="0.1"/>
+<text x="400" y="369" text-anchor="middle" font-size="18" fill="#c2410c" font-weight="bold">4 хорошая → первая плохая правее → left = mid + 1 = 5</text>
+<text x="40" y="416" text-anchor="start" font-size="12" fill="#6b7280">синяя = isBadVersion вернул false (хорошая), красная = true (плохая), серая = отброшена</text>
+<text x="770" y="416" text-anchor="end" font-size="11" fill="#6b7280">шаг 1 / 4</text>
+</g>
+<g opacity="0"><animate attributeName="opacity" values="0;1;0" keyTimes="0;0.4000;0.6000" calcMode="discrete" dur="20s" repeatCount="indefinite"/>
+<rect x="60" y="112" width="70" height="60" rx="10" fill="#e5e7eb" stroke="#d1d5db" stroke-width="2"/>
+<text x="95" y="151" text-anchor="middle" font-size="26" fill="#9ca3af" font-weight="bold">1</text>
+<text x="95" y="192" text-anchor="middle" font-size="11" fill="#9ca3af">версия</text>
+<rect x="145" y="112" width="70" height="60" rx="10" fill="#e5e7eb" stroke="#d1d5db" stroke-width="2"/>
+<text x="180" y="151" text-anchor="middle" font-size="26" fill="#9ca3af" font-weight="bold">2</text>
+<text x="180" y="192" text-anchor="middle" font-size="11" fill="#9ca3af">версия</text>
+<rect x="230" y="112" width="70" height="60" rx="10" fill="#e5e7eb" stroke="#d1d5db" stroke-width="2"/>
+<text x="265" y="151" text-anchor="middle" font-size="26" fill="#9ca3af" font-weight="bold">3</text>
+<text x="265" y="192" text-anchor="middle" font-size="11" fill="#9ca3af">версия</text>
+<rect x="315" y="112" width="70" height="60" rx="10" fill="#bfdbfe" stroke="#2563eb" stroke-width="3"/>
+<text x="350" y="151" text-anchor="middle" font-size="26" fill="#1f2937" font-weight="bold">4</text>
+<text x="350" y="192" text-anchor="middle" font-size="11" fill="#9ca3af">версия</text>
+<rect x="400" y="112" width="70" height="60" rx="10" fill="#f9fafb" stroke="#d1d5db" stroke-width="2"/>
+<text x="435" y="151" text-anchor="middle" font-size="26" fill="#1f2937" font-weight="bold">5</text>
+<text x="435" y="192" text-anchor="middle" font-size="11" fill="#9ca3af">версия</text>
+<rect x="485" y="112" width="70" height="60" rx="10" fill="#fecaca" stroke="#d97706" stroke-width="4"/>
+<text x="520" y="151" text-anchor="middle" font-size="26" fill="#1f2937" font-weight="bold">6</text>
+<text x="520" y="192" text-anchor="middle" font-size="11" fill="#9ca3af">версия</text>
+<rect x="570" y="112" width="70" height="60" rx="10" fill="#f9fafb" stroke="#d1d5db" stroke-width="2"/>
+<text x="605" y="151" text-anchor="middle" font-size="26" fill="#1f2937" font-weight="bold">7</text>
+<text x="605" y="192" text-anchor="middle" font-size="11" fill="#9ca3af">версия</text>
+<rect x="655" y="112" width="70" height="60" rx="10" fill="#f9fafb" stroke="#d1d5db" stroke-width="2"/>
+<text x="690" y="151" text-anchor="middle" font-size="26" fill="#1f2937" font-weight="bold">8</text>
+<text x="690" y="192" text-anchor="middle" font-size="11" fill="#9ca3af">версия</text>
+<text x="520" y="92" text-anchor="middle" font-size="18" fill="#d97706" font-weight="bold">mid</text>
+<path d="M520 96 L520 108 M514 102 L520 110 L526 102" stroke="#d97706" stroke-width="3" fill="none"/>
+<path d="M435 214 L428 228 L442 228 Z" fill="#2563eb"/>
+<text x="435" y="248" text-anchor="middle" font-size="16" fill="#2563eb" font-weight="bold">left = 5</text>
+<path d="M690 214 L683 228 L697 228 Z" fill="#7c3aed"/>
+<text x="690" y="248" text-anchor="middle" font-size="16" fill="#7c3aed" font-weight="bold">right = 8</text>
+<text x="400" y="312" text-anchor="middle" font-size="17" fill="#1f2937">mid = 5 + (8 − 5) / 2 = 6, isBadVersion(6) = true</text>
+<rect x="40" y="338" width="720" height="48" rx="10" fill="#c2410c" opacity="0.1"/>
+<text x="400" y="369" text-anchor="middle" font-size="18" fill="#c2410c" font-weight="bold">6 плохая, но левее может быть более ранняя → right = mid − 1 = 5</text>
+<text x="40" y="416" text-anchor="start" font-size="12" fill="#6b7280">синяя = isBadVersion вернул false (хорошая), красная = true (плохая), серая = отброшена</text>
+<text x="770" y="416" text-anchor="end" font-size="11" fill="#6b7280">шаг 2 / 4</text>
+</g>
+<g opacity="0"><animate attributeName="opacity" values="0;1;0" keyTimes="0;0.6000;0.8000" calcMode="discrete" dur="20s" repeatCount="indefinite"/>
+<rect x="60" y="112" width="70" height="60" rx="10" fill="#e5e7eb" stroke="#d1d5db" stroke-width="2"/>
+<text x="95" y="151" text-anchor="middle" font-size="26" fill="#9ca3af" font-weight="bold">1</text>
+<text x="95" y="192" text-anchor="middle" font-size="11" fill="#9ca3af">версия</text>
+<rect x="145" y="112" width="70" height="60" rx="10" fill="#e5e7eb" stroke="#d1d5db" stroke-width="2"/>
+<text x="180" y="151" text-anchor="middle" font-size="26" fill="#9ca3af" font-weight="bold">2</text>
+<text x="180" y="192" text-anchor="middle" font-size="11" fill="#9ca3af">версия</text>
+<rect x="230" y="112" width="70" height="60" rx="10" fill="#e5e7eb" stroke="#d1d5db" stroke-width="2"/>
+<text x="265" y="151" text-anchor="middle" font-size="26" fill="#9ca3af" font-weight="bold">3</text>
+<text x="265" y="192" text-anchor="middle" font-size="11" fill="#9ca3af">версия</text>
+<rect x="315" y="112" width="70" height="60" rx="10" fill="#bfdbfe" stroke="#2563eb" stroke-width="3"/>
+<text x="350" y="151" text-anchor="middle" font-size="26" fill="#1f2937" font-weight="bold">4</text>
+<text x="350" y="192" text-anchor="middle" font-size="11" fill="#9ca3af">версия</text>
+<rect x="400" y="112" width="70" height="60" rx="10" fill="#bfdbfe" stroke="#d97706" stroke-width="4"/>
+<text x="435" y="151" text-anchor="middle" font-size="26" fill="#1f2937" font-weight="bold">5</text>
+<text x="435" y="192" text-anchor="middle" font-size="11" fill="#9ca3af">версия</text>
+<rect x="485" y="112" width="70" height="60" rx="10" fill="#fecaca" stroke="#dc2626" stroke-width="3"/>
+<text x="520" y="151" text-anchor="middle" font-size="26" fill="#1f2937" font-weight="bold">6</text>
+<text x="520" y="192" text-anchor="middle" font-size="11" fill="#9ca3af">версия</text>
+<rect x="570" y="112" width="70" height="60" rx="10" fill="#e5e7eb" stroke="#d1d5db" stroke-width="2"/>
+<text x="605" y="151" text-anchor="middle" font-size="26" fill="#9ca3af" font-weight="bold">7</text>
+<text x="605" y="192" text-anchor="middle" font-size="11" fill="#9ca3af">версия</text>
+<rect x="655" y="112" width="70" height="60" rx="10" fill="#e5e7eb" stroke="#d1d5db" stroke-width="2"/>
+<text x="690" y="151" text-anchor="middle" font-size="26" fill="#9ca3af" font-weight="bold">8</text>
+<text x="690" y="192" text-anchor="middle" font-size="11" fill="#9ca3af">версия</text>
+<text x="435" y="92" text-anchor="middle" font-size="18" fill="#d97706" font-weight="bold">mid</text>
+<path d="M435 96 L435 108 M429 102 L435 110 L441 102" stroke="#d97706" stroke-width="3" fill="none"/>
+<path d="M435 214 L428 228 L442 228 Z" fill="#2563eb"/>
+<text x="435" y="248" text-anchor="middle" font-size="16" fill="#2563eb" font-weight="bold">left = right = 5</text>
+<text x="400" y="312" text-anchor="middle" font-size="17" fill="#1f2937">mid = 5, isBadVersion(5) = false</text>
+<rect x="40" y="338" width="720" height="48" rx="10" fill="#c2410c" opacity="0.1"/>
+<text x="400" y="369" text-anchor="middle" font-size="18" fill="#c2410c" font-weight="bold">5 хорошая → left = mid + 1 = 6</text>
+<text x="40" y="416" text-anchor="start" font-size="12" fill="#6b7280">синяя = isBadVersion вернул false (хорошая), красная = true (плохая), серая = отброшена</text>
+<text x="770" y="416" text-anchor="end" font-size="11" fill="#6b7280">шаг 3 / 4</text>
+</g>
+<g opacity="0"><animate attributeName="opacity" values="0;1" keyTimes="0;0.8000" calcMode="discrete" dur="20s" repeatCount="indefinite"/>
+<rect x="60" y="112" width="70" height="60" rx="10" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="95" y="151" text-anchor="middle" font-size="26" fill="#1f2937" font-weight="bold">1</text>
+<text x="95" y="192" text-anchor="middle" font-size="11" fill="#9ca3af">версия</text>
+<rect x="145" y="112" width="70" height="60" rx="10" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="180" y="151" text-anchor="middle" font-size="26" fill="#1f2937" font-weight="bold">2</text>
+<text x="180" y="192" text-anchor="middle" font-size="11" fill="#9ca3af">версия</text>
+<rect x="230" y="112" width="70" height="60" rx="10" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="265" y="151" text-anchor="middle" font-size="26" fill="#1f2937" font-weight="bold">3</text>
+<text x="265" y="192" text-anchor="middle" font-size="11" fill="#9ca3af">версия</text>
+<rect x="315" y="112" width="70" height="60" rx="10" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="350" y="151" text-anchor="middle" font-size="26" fill="#1f2937" font-weight="bold">4</text>
+<text x="350" y="192" text-anchor="middle" font-size="11" fill="#9ca3af">версия</text>
+<rect x="400" y="112" width="70" height="60" rx="10" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="435" y="151" text-anchor="middle" font-size="26" fill="#1f2937" font-weight="bold">5</text>
+<text x="435" y="192" text-anchor="middle" font-size="11" fill="#9ca3af">версия</text>
+<rect x="485" y="112" width="70" height="60" rx="10" fill="#fee2e2" stroke="#dc2626" stroke-width="2"/>
+<text x="520" y="151" text-anchor="middle" font-size="26" fill="#1f2937" font-weight="bold">6</text>
+<text x="520" y="192" text-anchor="middle" font-size="11" fill="#9ca3af">версия</text>
+<rect x="570" y="112" width="70" height="60" rx="10" fill="#fee2e2" stroke="#dc2626" stroke-width="2"/>
+<text x="605" y="151" text-anchor="middle" font-size="26" fill="#1f2937" font-weight="bold">7</text>
+<text x="605" y="192" text-anchor="middle" font-size="11" fill="#9ca3af">версия</text>
+<rect x="655" y="112" width="70" height="60" rx="10" fill="#fee2e2" stroke="#dc2626" stroke-width="2"/>
+<text x="690" y="151" text-anchor="middle" font-size="26" fill="#1f2937" font-weight="bold">8</text>
+<text x="690" y="192" text-anchor="middle" font-size="11" fill="#9ca3af">версия</text>
+<path d="M520 214 L513 228 L527 228 Z" fill="#2563eb"/>
+<text x="520" y="248" text-anchor="middle" font-size="16" fill="#2563eb" font-weight="bold">left = 6</text>
+<path d="M435 214 L428 228 L442 228 Z" fill="#7c3aed"/>
+<text x="435" y="248" text-anchor="middle" font-size="16" fill="#7c3aed" font-weight="bold">right = 5</text>
+<line x1="477" y1="78" x2="477" y2="196" stroke="#16a34a" stroke-width="4" stroke-dasharray="7 5"/>
+<text x="477" y="66" text-anchor="middle" font-size="15" fill="#16a34a" font-weight="bold">первая плохая</text>
+<text x="400" y="312" text-anchor="middle" font-size="17" fill="#1f2937">left &gt; right: границы вплотную. Левее left все хорошие, начиная с left все плохие</text>
+<rect x="40" y="338" width="720" height="48" rx="10" fill="#16a34a" opacity="0.1"/>
+<text x="400" y="369" text-anchor="middle" font-size="18" fill="#16a34a" font-weight="bold">return left = 6: первая плохая версия</text>
+<text x="40" y="416" text-anchor="start" font-size="12" fill="#6b7280">синяя = isBadVersion вернул false (хорошая), красная = true (плохая), серая = отброшена</text>
+<text x="770" y="416" text-anchor="end" font-size="11" fill="#6b7280">шаг 4 / 4</text>
+</g>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTpkODhiZDFlNC1hODEzLTRlM2ItODZmMi1kZjkyNmU1ZDNhNDMAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaPmU0kbcyedDf0DSEvvMtJ4AAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDo0NTAzYjZkNy1kNzRiLTRmMzYtYmVmYy02YWYwNGEzOTczZDJscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNosb5isMHmvoOoAf9FBbpoUQAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggQ50uF60SOw+imsY95ZqvVN5kAdj42WRpwSPiWIga6wOkZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaMmpQmMOLmcS4jTkgxP9tAUAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIIAdy2E3dV3AvpnSlmF/UNlOJs2lKjtk9wQUa6XirxqRZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GUnuZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOmQ4OGJkMWU0LWE4MTMtNGUzYi04NmYyLWRmOTI2ZTVkM2E0My9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjVjNGRkYmI4LTY5OGEtNDNhNS05NzI4LTJhYTQ2MGRjY2EzM3JjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCBDnS4XrRI7D6Kaxj3lmq9U3mQB2PjZZGnBI+JYiBrrA6JjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFgg49Pq14jz/DBfpSY9ZfqL4t6GNY/Rt1pXj2Lv1W48ulSiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFgg7kifQAmIRtNExoenq998iwRPb+E9NT6Ydja4jSjvZV50Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQH4J68o2aKGzrXkoZUaUoqOng4HnZX/Lx58OJxMjHRBAKItWzy5FGGlx6R46FJRAnttLJwhm52jHdoVCPOWGnFQ=</c2pa:manifest></metadata></svg>
