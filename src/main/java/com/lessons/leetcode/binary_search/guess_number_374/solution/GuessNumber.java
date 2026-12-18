@@ -1,4 +1,4 @@
-package com.lessons.leetcode.binary_search;
+package com.lessons.leetcode.binary_search.guess_number_374.solution;
 
 /**
  * <a href="https://leetcode.com/problems/guess-number-higher-or-lower/description/">...</a>

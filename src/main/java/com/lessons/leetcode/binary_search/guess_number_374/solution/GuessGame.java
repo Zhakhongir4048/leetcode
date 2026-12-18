@@ -1,4 +1,4 @@
-package com.lessons.leetcode.binary_search;
+package com.lessons.leetcode.binary_search.guess_number_374.solution;
 
 public class GuessGame implements GuessGameApi {
 
